@@ -1,0 +1,6 @@
+check_name,issue_count,severity
+missing_patient_id,0,high
+duplicate_visit_id,0,high
+negative_revenue,0,high
+invalid_length_of_stay,0,medium
+discharge_before_admit,0,high

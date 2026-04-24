@@ -1,0 +1,1202 @@
+patient_id,visit_id,admit_date,discharge_date,department,payer_type,facility_location,diagnosis_group,length_of_stay,revenue,cost,readmission_flag,patient_satisfaction_score
+P000001,V0000001,2025-06-15,2025-06-17,Cardiology,Self Pay,Kansas City,Respiratory,2,5991.02,3857.94,0,82
+P000002,V0000002,2025-10-02,2025-10-08,Emergency,Medicaid,Kansas City,Cancer Care,6,9881.4,5662.81,0,81
+P000003,V0000003,2025-04-20,2025-04-23,Emergency,Commercial,Wichita,Neurological,3,9752.82,6150.19,0,83
+P000004,V0000004,2025-02-05,2025-02-14,Cardiology,Commercial,Wichita,Respiratory,9,8632.14,6160.87,0,61
+P000005,V0000005,2025-10-17,2025-10-20,Emergency,Medicare,Kansas City,Cancer Care,3,11138.31,9122.57,0,78
+,V0000006,2025-10-27,2025-10-28,Neurology,Commercial,Overland Park,Respiratory,1,9699.2,6532.82,0,75
+P000007,V0000007,2025-10-13,2025-10-14,Cardiology,Medicaid,Wichita,Cardiac,1,10554.05,6471.3,0,80
+P000008,V0000008,2025-10-04,2025-10-05,Emergency,Medicaid,Overland Park,Respiratory,1,3151.32,2309.97,0,83
+P000009,V0000009,2025-10-25,2025-11-05,Oncology,Medicare,Topeka,Respiratory,11,8484.02,4823.97,0,84
+P000010,V0000010,2025-10-08,2025-10-09,General Medicine,Commercial,Kansas City,Cancer Care,1,9604.55,8459.37,0,93
+P000011,V0000011,2025-04-16,2025-04-19,Neurology,Self Pay,Topeka,Neurological,3,7167.31,5802.99,0,64
+P000012,V0000012,2025-10-27,2025-10-29,Neurology,Medicaid,Topeka,Cardiac,2,5708.4,3739.84,0,70
+P000013,V0000013,2025-04-03,2025-04-04,General Medicine,Medicare,Kansas City,Cancer Care,1,8504.22,6048.38,0,94
+P000014,V0000014,2025-06-03,2025-06-07,Oncology,Self Pay,Topeka,General Illness,4,10258.07,9013.65,0,78
+P000015,V0000015,2025-08-18,2025-08-23,Orthopedics,Commercial,Kansas City,Cancer Care,5,10033.18,6034.97,0,90
+P000016,V0000016,2025-08-03,2025-08-06,Cardiology,Medicaid,Overland Park,Neurological,3,6545.84,4580.1,0,89
+P000017,V0000017,2025-08-04,2025-08-09,Emergency,Commercial,Topeka,Injury,5,8165.72,5814.79,0,81
+P000018,V0000018,2025-12-22,2026-01-04,Orthopedics,Self Pay,Wichita,Respiratory,13,-100.0,9353.41,0,88
+P000019,V0000019,2025-02-17,2025-02-18,Orthopedics,Self Pay,Kansas City,Respiratory,1,9296.33,5664.56,0,69
+P000020,V0000020,2025-12-26,2026-01-03,Orthopedics,Self Pay,Topeka,General Illness,8,8639.16,5580.82,0,79
+P000021,V0000021,2025-07-17,2025-07-18,General Medicine,Medicaid,Kansas City,Neurological,1,7393.65,5787.3,0,84
+P000022,V0000022,2025-07-01,2025-07-02,Cardiology,Commercial,Wichita,Respiratory,1,8712.12,5650.13,0,76
+P000023,V0000023,2025-04-22,2025-04-25,Orthopedics,Medicare,Overland Park,Neurological,3,8262.29,6558.97,0,78
+P000024,V0000024,2025-07-20,2025-07-22,Neurology,Commercial,Overland Park,Neurological,2,5831.42,5127.17,1,95
+P000025,V0000025,2025-07-25,2025-07-27,Oncology,Medicaid,Overland Park,Neurological,2,10899.76,6086.06,0,84
+P000026,V0000026,2025-10-09,2025-10-11,Orthopedics,Self Pay,Topeka,General Illness,2,7185.61,4028.64,0,80
+P000027,V0000027,2025-07-14,2025-07-16,Cardiology,Medicare,Kansas City,Cardiac,2,8446.83,6227.4,0,69
+P000028,V0000028,2025-03-19,2025-03-20,Cardiology,Medicare,Kansas City,Neurological,1,9589.15,6463.84,0,70
+P000029,V0000029,2025-10-29,2025-10-31,Cardiology,Medicaid,Topeka,Respiratory,2,8240.57,7193.29,0,65
+P000030,V0000030,2025-03-16,2025-03-23,Neurology,Medicaid,Topeka,Cardiac,0,13000.26,7430.73,0,83
+P000031,V0000031,2025-12-20,2025-12-25,Oncology,Commercial,Wichita,General Illness,5,11577.59,9027.71,0,90
+P000032,V0000032,2025-10-14,2025-10-25,Neurology,Self Pay,Wichita,Neurological,11,4007.63,3590.92,0,93
+P000033,V0000033,2025-02-23,2025-02-28,Neurology,Self Pay,Kansas City,Cardiac,5,5201.5,3945.95,0,74
+P000034,V0000034,2025-02-04,2025-02-07,Cardiology,Self Pay,Overland Park,Respiratory,3,10871.52,6377.77,0,86
+P000035,V0000035,2025-06-24,2025-07-01,Oncology,Commercial,Kansas City,Respiratory,7,6860.43,5759.65,0,85
+P000036,V0000036,2025-10-18,2025-10-21,Cardiology,Commercial,Topeka,Cancer Care,3,3009.34,1927.5,0,90
+P000037,V0000037,2025-01-14,2025-01-17,Emergency,Medicare,Wichita,Cardiac,3,8965.63,5905.42,0,75
+P000038,V0000038,2025-11-21,2025-12-03,Orthopedics,Medicaid,Topeka,Neurological,12,2849.9,1602.63,0,87
+P000039,V0000039,2025-03-04,2025-03-10,Emergency,Self Pay,Wichita,Neurological,6,8611.78,5752.34,1,75
+P000040,V0000040,2025-09-05,2025-09-13,Orthopedics,Commercial,Overland Park,Respiratory,8,7187.33,6189.34,0,89
+P000041,V0000041,2025-06-25,2025-06-27,General Medicine,Medicaid,Wichita,General Illness,2,7717.89,6860.78,0,77
+P000042,V0000042,2025-03-24,2025-03-25,Oncology,Commercial,Overland Park,Cancer Care,1,9531.29,5692.11,1,76
+P000043,V0000043,2025-07-05,2025-07-07,Cardiology,Commercial,Topeka,General Illness,2,8309.67,5612.18,0,73
+P000044,V0000044,2025-02-16,2025-02-19,General Medicine,Medicaid,Topeka,Cardiac,3,7585.42,4312.04,0,79
+P000045,V0000045,2025-07-02,2025-07-03,Cardiology,Medicaid,Overland Park,Cancer Care,1,8263.78,6752.13,1,80
+P000046,V0000046,2025-04-10,2025-04-13,Cardiology,Self Pay,Overland Park,Cardiac,3,7844.65,5794.61,1,77
+P000047,V0000047,2025-09-23,2025-09-27,Neurology,Medicaid,Kansas City,Respiratory,4,11479.9,9666.85,0,85
+P000048,V0000048,2025-05-24,2025-05-29,Neurology,Medicaid,Overland Park,General Illness,5,7828.19,5689.28,0,64
+P000049,V0000049,2025-11-06,2025-11-11,Orthopedics,Self Pay,Topeka,Injury,5,4915.83,4037.96,0,73
+P000050,V0000050,2025-02-11,2025-02-14,Cardiology,Commercial,Overland Park,Neurological,3,7680.99,6625.18,0,85
+P000051,V0000051,2025-04-11,2025-04-13,Orthopedics,Medicare,Wichita,Cancer Care,2,5411.16,3897.02,0,77
+P000052,V0000052,2025-11-09,2025-11-13,Emergency,Self Pay,Topeka,General Illness,4,3256.77,2635.46,0,85
+P000053,V0000053,2025-02-13,2025-02-22,General Medicine,Commercial,Wichita,General Illness,9,8375.21,4923.49,0,88
+P000054,V0000054,2025-04-13,2025-04-15,Neurology,Medicare,Wichita,General Illness,2,9598.61,7993.43,0,75
+P000055,V0000055,2025-06-20,2025-06-22,Emergency,Self Pay,Wichita,Neurological,2,7007.78,4834.02,0,66
+P000056,V0000056,2025-02-13,2025-02-15,General Medicine,Medicare,Overland Park,Cardiac,2,3247.44,2297.32,1,79
+P000057,V0000057,2025-01-15,2025-01-19,Cardiology,Self Pay,Overland Park,Cancer Care,4,5115.8,3317.35,0,81
+P000058,V0000058,2025-11-02,2025-11-06,Neurology,Medicaid,Overland Park,Cancer Care,4,7023.25,6296.13,0,91
+P000059,V0000059,2025-10-08,2025-10-19,Cardiology,Commercial,Kansas City,General Illness,11,8223.59,6573.23,0,82
+P000060,V0000060,2025-11-29,2025-12-05,Emergency,Medicare,Wichita,Cardiac,6,10811.7,9000.41,0,80
+P000061,V0000061,2025-04-19,2025-04-20,Emergency,Medicaid,Overland Park,Injury,1,4006.75,2361.08,1,78
+P000062,V0000062,2025-09-14,2025-09-19,Cardiology,Medicaid,Topeka,Cancer Care,5,11969.61,10565.05,1,84
+P000063,V0000063,2025-08-03,2025-08-04,Cardiology,Commercial,Topeka,Neurological,1,6479.46,4828.15,0,84
+P000064,V0000064,2025-12-06,2025-12-07,Oncology,Self Pay,Overland Park,Cancer Care,1,5655.85,4018.57,1,71
+P000065,V0000065,2025-03-19,2025-03-20,Oncology,Commercial,Wichita,Cardiac,1,11478.8,9948.96,0,78
+P000066,V0000066,2025-11-08,2025-11-10,Emergency,Medicare,Overland Park,Cardiac,2,9103.05,5719.21,0,69
+P000067,V0000067,2025-08-31,2025-09-03,Oncology,Commercial,Kansas City,Injury,3,7820.2,6069.61,0,75
+P000068,V0000068,2025-12-16,2025-12-17,Oncology,Self Pay,Kansas City,Cancer Care,1,9378.24,6507.19,0,88
+P000069,V0000069,2025-01-30,2025-02-15,Cardiology,Medicare,Topeka,Respiratory,16,13750.12,9912.14,1,87
+P000070,V0000070,2025-02-20,2025-02-25,Oncology,Self Pay,Kansas City,Respiratory,5,1762.1,1023.99,0,82
+P000071,V0000071,2025-08-15,2025-08-20,Orthopedics,Medicare,Topeka,Neurological,5,11014.98,6364.18,0,80
+P000072,V0000072,2025-09-18,2025-09-22,Oncology,Self Pay,Overland Park,General Illness,4,8422.59,5718.8,0,86
+P000073,V0000073,2025-09-25,2025-09-30,Orthopedics,Medicare,Wichita,Cardiac,5,3729.64,2724.15,0,84
+P000074,V0000074,2025-08-02,2025-08-03,Emergency,Self Pay,Wichita,Injury,1,8152.88,6282.21,0,71
+P000075,V0000075,2025-02-07,2025-02-10,General Medicine,Medicare,Wichita,Respiratory,3,9711.27,8409.3,0,79
+P000076,V0000076,2025-04-19,2025-04-20,General Medicine,Medicaid,Kansas City,Cardiac,1,8005.14,5402.49,1,80
+P000077,V0000077,2025-11-26,2025-11-29,General Medicine,Medicaid,Overland Park,Injury,3,10405.84,8868.89,0,84
+P000078,V0000078,2025-03-12,2025-03-13,Neurology,Medicare,Kansas City,Neurological,1,8307.57,6366.63,0,86
+P000079,V0000079,2025-09-07,2025-09-10,Cardiology,Medicare,Overland Park,General Illness,3,10405.52,6548.08,0,67
+P000080,V0000080,2025-08-09,2025-08-12,Oncology,Self Pay,Topeka,Neurological,3,11944.5,7727.79,0,75
+P000081,V0000081,2025-04-11,2025-04-17,Orthopedics,Medicaid,Kansas City,General Illness,6,11874.33,6837.64,0,79
+P000082,V0000082,2025-07-07,2025-07-09,Emergency,Medicaid,Wichita,Neurological,2,7832.05,4647.12,0,89
+P000083,V0000083,2025-12-27,2025-12-31,Emergency,Self Pay,Topeka,Cancer Care,4,900.0,614.67,0,72
+P000084,V0000084,2025-11-16,2025-11-25,Orthopedics,Commercial,Kansas City,Cardiac,9,4088.46,2666.68,0,81
+P000085,V0000085,2025-02-23,2025-02-24,Emergency,Medicaid,Topeka,Respiratory,1,10754.34,7440.94,0,91
+P000086,V0000086,2025-04-03,2025-04-09,Orthopedics,Medicare,Wichita,General Illness,6,9078.22,7724.8,0,78
+P000087,V0000087,2025-05-13,2025-05-26,Neurology,Medicare,Wichita,General Illness,13,5875.64,5023.52,0,80
+P000088,V0000088,2025-06-17,2025-06-24,Emergency,Medicaid,Kansas City,General Illness,7,6516.97,5248.31,1,73
+P000089,V0000089,2025-04-04,2025-04-07,Neurology,Commercial,Topeka,Respiratory,3,6173.18,3881.12,0,93
+P000090,V0000090,2025-11-21,2025-11-24,Emergency,Medicaid,Kansas City,Cancer Care,3,8213.25,5538.49,0,78
+P000091,V0000091,2025-04-24,2025-04-29,Emergency,Medicaid,Kansas City,Neurological,5,11212.13,8317.56,0,90
+P000092,V0000092,2025-01-06,2025-01-16,Orthopedics,Self Pay,Topeka,Cancer Care,10,6458.99,5067.98,0,83
+P000093,V0000093,2025-03-08,2025-03-15,Emergency,Medicare,Kansas City,Cardiac,7,4900.19,3803.5,0,87
+P000094,V0000094,2025-05-15,2025-05-19,Emergency,Medicare,Overland Park,Injury,4,6992.94,4799.88,0,76
+P000095,V0000095,2025-11-18,2025-11-20,Orthopedics,Medicare,Topeka,Neurological,2,8632.17,7565.02,0,74
+P000096,V0000096,2025-09-14,2025-09-15,General Medicine,Medicare,Topeka,Injury,1,4203.91,2972.82,0,88
+P000097,V0000097,2025-01-10,2025-01-11,Orthopedics,Commercial,Kansas City,Respiratory,1,8946.93,5159.41,0,68
+P000098,V0000098,2025-09-16,2025-09-20,Oncology,Medicare,Wichita,Cardiac,4,5804.11,3502.26,0,86
+P000099,V0000099,2025-08-17,2025-08-18,Emergency,Self Pay,Wichita,Cancer Care,1,9031.45,7557.66,0,78
+P000100,V0000100,2025-07-21,2025-07-22,Oncology,Medicaid,Overland Park,Cardiac,1,4610.52,3278.06,0,65
+P000101,V0000101,2025-06-25,2025-06-26,Cardiology,Medicare,Wichita,Injury,1,4565.02,2752.37,0,88
+P000102,V0000102,2025-01-28,2025-01-31,Cardiology,Commercial,Kansas City,General Illness,3,6107.31,5031.17,0,74
+P000103,V0000103,2025-05-11,2025-05-19,Neurology,Medicare,Kansas City,Respiratory,8,6834.11,5964.91,0,79
+P000104,V0000104,2025-12-07,2025-12-11,Neurology,Medicaid,Overland Park,General Illness,4,8691.84,6329.56,0,71
+P000105,V0000105,2025-05-31,2025-06-01,Emergency,Self Pay,Overland Park,Cardiac,1,7299.42,4137.44,0,77
+P000106,V0000106,2025-05-18,2025-05-21,Neurology,Commercial,Topeka,Injury,3,2970.79,2500.89,0,85
+P000107,V0000107,2025-06-18,2025-06-22,Oncology,Medicaid,Overland Park,Respiratory,4,7693.06,6204.55,0,100
+P000108,V0000108,2025-06-08,2025-06-12,Cardiology,Medicaid,Overland Park,Respiratory,4,9793.35,7408.62,0,64
+P000109,V0000109,2025-06-21,2025-06-28,Neurology,Commercial,Wichita,Injury,7,6335.31,4507.05,0,96
+P000110,V0000110,2025-09-15,2025-09-20,General Medicine,Medicare,Overland Park,Cancer Care,5,10813.08,9300.19,0,87
+P000111,V0000111,2025-01-03,2025-01-06,Emergency,Medicaid,Kansas City,Cardiac,3,11830.41,7223.36,0,76
+P000112,V0000112,2025-07-24,2025-07-28,Oncology,Commercial,Wichita,Respiratory,4,7866.92,5899.45,0,77
+P000113,V0000113,2025-06-03,2025-06-11,Orthopedics,Medicare,Kansas City,Cancer Care,8,9044.33,6112.89,0,87
+P000114,V0000114,2025-09-28,2025-10-02,Cardiology,Self Pay,Topeka,General Illness,4,7160.88,4488.0,0,88
+P000115,V0000115,2025-09-11,2025-09-16,Cardiology,Medicaid,Overland Park,Respiratory,5,9146.2,7258.16,0,56
+P000116,V0000116,2025-09-20,2025-09-24,General Medicine,Self Pay,Overland Park,Cancer Care,4,9496.7,7457.05,0,71
+P000117,V0000117,2025-09-16,2025-09-18,Oncology,Commercial,Overland Park,Respiratory,2,12843.59,9631.72,1,96
+P000118,V0000118,2025-01-16,2025-01-17,Emergency,Medicare,Topeka,Respiratory,1,6914.19,5299.44,1,80
+P000119,V0000119,2025-07-12,2025-07-15,Neurology,Commercial,Kansas City,General Illness,3,10237.78,5864.54,0,88
+P000120,V0000120,2025-09-30,2025-10-04,General Medicine,Medicare,Wichita,Injury,4,9765.04,7732.39,0,88
+P000121,V0000121,2025-01-02,2025-01-03,Neurology,Commercial,Kansas City,General Illness,1,12230.11,6866.29,1,80
+P000122,V0000122,2025-09-27,2025-10-05,Emergency,Self Pay,Topeka,Respiratory,8,9876.89,6252.34,0,72
+P000123,V0000123,2025-05-16,2025-05-19,Cardiology,Medicare,Overland Park,General Illness,3,11086.9,8424.33,0,92
+P000124,V0000124,2025-11-29,2025-12-03,Neurology,Self Pay,Wichita,Respiratory,4,9198.0,6325.33,1,81
+P000125,V0000125,2025-09-03,2025-09-06,General Medicine,Medicaid,Kansas City,Cancer Care,3,11853.54,6791.53,0,75
+P000126,V0000126,2025-11-20,2025-11-25,General Medicine,Medicare,Kansas City,Cancer Care,5,10178.35,7233.65,0,76
+P000127,V0000127,2025-03-17,2025-03-18,Orthopedics,Medicaid,Topeka,Cancer Care,1,5249.24,4257.27,0,99
+P000128,V0000128,2025-10-18,2025-10-19,Cardiology,Commercial,Wichita,Respiratory,1,6259.69,4690.11,0,68
+P000129,V0000129,2025-09-06,2025-09-10,Orthopedics,Commercial,Overland Park,General Illness,4,8404.8,6036.36,0,86
+P000130,V0000130,2025-09-08,2025-09-11,Orthopedics,Medicaid,Wichita,Neurological,3,6307.83,4852.25,0,72
+P000131,V0000131,2025-08-27,2025-08-29,Emergency,Medicare,Topeka,Respiratory,2,900.0,528.17,1,63
+P000132,V0000132,2025-08-31,2025-09-02,Emergency,Medicaid,Wichita,Respiratory,2,6399.51,4097.88,0,78
+P000133,V0000133,2025-09-17,2025-09-20,Neurology,Medicaid,Wichita,Cardiac,3,5607.92,4155.4,0,72
+P000134,V0000134,2025-04-18,2025-04-19,Emergency,Commercial,Overland Park,General Illness,1,11009.95,9109.44,0,87
+P000135,V0000135,2025-09-26,2025-09-30,Orthopedics,Medicaid,Overland Park,Cancer Care,4,11821.62,7684.15,0,94
+P000136,V0000136,2025-11-20,2025-11-24,Oncology,Medicaid,Kansas City,General Illness,4,6873.08,5651.91,0,70
+P000137,V0000137,2025-07-06,2025-07-07,Cardiology,Self Pay,Wichita,Neurological,1,6813.08,4464.76,0,91
+P000138,V0000138,2025-01-13,2025-01-18,Cardiology,Commercial,Wichita,General Illness,5,7952.29,5491.54,0,70
+P000139,V0000139,2025-08-19,2025-08-25,Neurology,Medicaid,Overland Park,Neurological,6,6110.86,3443.63,0,74
+P000140,V0000140,2025-06-26,2025-07-02,Neurology,Medicaid,Kansas City,Injury,6,10380.18,6631.84,0,83
+P000141,V0000141,2025-01-01,2025-01-07,Orthopedics,Medicaid,Wichita,Respiratory,6,5749.09,3924.53,0,69
+P000142,V0000142,2025-04-11,2025-04-14,General Medicine,Commercial,Topeka,Injury,3,14145.73,8485.03,0,83
+P000143,V0000143,2025-07-10,2025-07-11,Emergency,Self Pay,Wichita,Cancer Care,1,12340.28,8059.92,0,93
+P000144,V0000144,2025-02-09,2025-02-11,Orthopedics,Self Pay,Topeka,Respiratory,2,8945.2,7180.93,0,84
+P000145,V0000145,2025-05-24,2025-06-02,Emergency,Commercial,Topeka,General Illness,9,8053.89,5402.9,1,84
+P000146,V0000146,2025-03-18,2025-03-27,Cardiology,Medicaid,Wichita,Cancer Care,9,4068.28,2736.72,1,89
+P000147,V0000147,2025-06-11,2025-06-15,Cardiology,Medicaid,Wichita,Respiratory,4,10793.2,5998.4,0,61
+P000148,V0000148,2025-11-20,2025-11-25,Neurology,Medicare,Kansas City,Respiratory,5,6168.68,3651.86,0,67
+P000149,V0000149,2025-07-30,2025-08-01,Neurology,Medicare,Topeka,Neurological,2,9458.0,6898.87,0,84
+P000150,V0000150,2025-01-26,2025-01-30,Oncology,Medicare,Overland Park,Neurological,4,7276.83,5313.77,1,77
+P000151,V0000151,2025-08-01,2025-08-03,Orthopedics,Medicaid,Topeka,Injury,2,10565.78,8014.12,0,87
+P000152,V0000152,2025-12-01,2025-12-03,Orthopedics,Self Pay,Overland Park,Injury,2,5866.24,3553.25,0,86
+P000153,V0000153,2025-09-05,2025-09-07,Oncology,Self Pay,Kansas City,Cardiac,2,8854.15,7246.15,0,75
+P000154,V0000154,2025-11-26,2025-12-02,Cardiology,Commercial,Overland Park,Cancer Care,6,7834.19,5519.44,0,69
+P000155,V0000155,2025-09-12,2025-09-16,Oncology,Medicare,Wichita,Injury,4,10597.41,6951.14,0,81
+P000156,V0000156,2025-08-19,2025-08-20,Neurology,Medicare,Overland Park,Cardiac,1,8498.51,6556.31,0,80
+P000157,V0000157,2025-02-16,2025-02-18,Cardiology,Medicaid,Kansas City,Injury,2,8294.2,5202.68,0,96
+P000158,V0000158,2025-05-03,2025-05-08,Orthopedics,Medicaid,Overland Park,Respiratory,5,6094.33,5345.94,0,56
+P000159,V0000159,2025-07-31,2025-08-03,Neurology,Self Pay,Overland Park,Neurological,3,10160.19,8062.48,0,99
+P000160,V0000160,2025-05-19,2025-05-28,Orthopedics,Commercial,Wichita,Injury,9,6820.94,6068.81,0,88
+P000161,V0000161,2025-10-22,2025-10-24,Orthopedics,Medicare,Overland Park,Respiratory,2,14061.48,11946.67,0,88
+P000162,V0000162,2025-05-19,2025-05-23,Cardiology,Self Pay,Wichita,General Illness,4,11064.34,7383.63,1,82
+P000163,V0000163,2025-08-17,2025-08-22,Neurology,Medicaid,Kansas City,Cardiac,5,8146.78,6154.46,0,76
+P000164,V0000164,2025-01-17,2025-01-18,Neurology,Self Pay,Wichita,Respiratory,1,6597.86,3927.78,0,85
+P000165,V0000165,2025-02-07,2025-02-09,Neurology,Self Pay,Wichita,Cardiac,2,9105.26,7519.71,0,74
+P000166,V0000166,2025-02-25,2025-03-01,Cardiology,Medicare,Overland Park,Cancer Care,4,9026.51,6850.18,0,84
+P000167,V0000167,2025-12-16,2025-12-24,Emergency,Self Pay,Kansas City,Cancer Care,8,7139.31,5820.14,0,75
+P000168,V0000168,2025-01-21,2025-01-24,Emergency,Medicare,Overland Park,Cancer Care,3,6714.54,5331.1,0,85
+P000169,V0000169,2025-01-20,2025-01-23,General Medicine,Medicaid,Overland Park,General Illness,3,7170.35,4996.14,0,77
+P000170,V0000170,2025-05-09,2025-05-15,Oncology,Self Pay,Kansas City,Respiratory,6,10309.7,8937.21,0,87
+P000171,V0000171,2025-02-06,2025-02-07,Orthopedics,Medicare,Wichita,Injury,1,7728.88,5419.02,0,89
+P000172,V0000172,2025-04-25,2025-04-26,Oncology,Commercial,Kansas City,Cancer Care,1,7316.8,6113.52,0,85
+P000173,V0000173,2025-06-04,2025-06-05,Neurology,Medicaid,Topeka,General Illness,1,11900.59,7537.17,0,79
+P000174,V0000174,2025-05-05,2025-05-06,Neurology,Medicare,Overland Park,Respiratory,1,8295.24,7277.03,0,89
+P000175,V0000175,2025-07-30,2025-08-02,General Medicine,Medicaid,Kansas City,Respiratory,3,13029.01,8379.01,0,91
+P000176,V0000176,2025-04-10,2025-04-12,Neurology,Self Pay,Kansas City,Injury,2,8292.48,6599.66,0,91
+P000177,V0000177,2025-04-27,2025-05-04,General Medicine,Self Pay,Topeka,Cardiac,7,9472.61,6810.6,0,80
+P000178,V0000178,2025-09-10,2025-09-20,Emergency,Medicaid,Wichita,Injury,10,6688.09,4419.67,0,98
+P000179,V0000179,2025-12-16,2025-12-25,Neurology,Medicare,Kansas City,Injury,9,10321.22,8472.45,0,76
+P000180,V0000180,2025-09-16,2025-09-22,Emergency,Medicare,Wichita,Cardiac,6,11417.68,9706.26,0,91
+P000181,V0000181,2025-06-09,2025-06-14,Cardiology,Medicare,Wichita,Cardiac,5,7111.21,6232.72,0,75
+P000182,V0000182,2025-05-16,2025-05-19,Orthopedics,Commercial,Wichita,Cancer Care,3,4802.33,4085.98,0,80
+P000183,V0000183,2025-04-06,2025-04-08,Cardiology,Self Pay,Wichita,General Illness,2,11189.6,7890.46,1,91
+P000184,V0000184,2025-01-29,2025-01-31,Oncology,Medicare,Wichita,Respiratory,2,7105.58,5221.37,0,84
+P000185,V0000185,2025-04-20,2025-04-26,Emergency,Medicare,Wichita,Respiratory,6,11979.73,6888.68,0,67
+P000186,V0000186,2025-12-30,2026-01-07,Emergency,Medicare,Wichita,Neurological,8,12927.48,7350.35,0,77
+P000187,V0000187,2025-12-31,2026-01-05,Orthopedics,Commercial,Kansas City,Cardiac,5,10677.69,7844.4,0,73
+P000188,V0000188,2025-06-18,2025-06-23,Cardiology,Medicare,Wichita,Respiratory,5,12526.11,8030.17,0,74
+P000189,V0000189,2025-06-09,2025-06-13,General Medicine,Self Pay,Topeka,Injury,4,6155.93,3741.31,0,80
+P000190,V0000190,2025-08-15,2025-08-17,Cardiology,Commercial,Kansas City,Respiratory,2,9830.74,7364.59,0,73
+P000191,V0000191,2025-05-24,2025-05-31,Emergency,Medicaid,Wichita,Respiratory,7,9365.94,8130.79,0,78
+P000192,V0000192,2025-10-15,2025-10-17,Cardiology,Self Pay,Topeka,Injury,2,8653.07,6828.2,0,71
+P000193,V0000193,2025-08-10,2025-08-14,Emergency,Commercial,Wichita,Cardiac,4,14817.46,9031.67,0,87
+P000194,V0000194,2025-07-10,2025-07-16,Oncology,Self Pay,Overland Park,Injury,6,6035.39,3582.29,0,90
+P000195,V0000195,2025-07-06,2025-07-08,General Medicine,Self Pay,Kansas City,General Illness,2,6755.31,4612.97,0,82
+P000196,V0000196,2025-07-30,2025-08-02,Cardiology,Self Pay,Kansas City,Neurological,3,4682.53,3004.56,0,84
+P000197,V0000197,2025-01-18,2025-01-20,Neurology,Commercial,Kansas City,Injury,2,10778.56,6039.5,0,71
+P000198,V0000198,2025-04-10,2025-04-11,General Medicine,Commercial,Topeka,Injury,1,7267.16,4913.56,0,89
+P000199,V0000199,2025-05-20,2025-05-24,Orthopedics,Commercial,Topeka,General Illness,4,11486.67,8154.72,0,60
+P000200,V0000200,2025-12-20,2025-12-29,Orthopedics,Medicaid,Topeka,Respiratory,9,7017.01,4055.07,0,82
+P000201,V0000201,2025-11-01,2025-11-08,General Medicine,Commercial,Kansas City,Cardiac,7,3703.21,2516.03,0,73
+P000202,V0000202,2025-02-24,2025-02-25,Neurology,Self Pay,Wichita,Injury,1,5439.63,3080.57,0,90
+P000203,V0000203,2025-08-09,2025-08-12,Neurology,Medicare,Wichita,Cardiac,3,10854.99,9031.77,0,83
+P000204,V0000204,2025-01-05,2025-01-13,General Medicine,Medicaid,Overland Park,Cancer Care,8,12950.06,7735.05,0,84
+P000205,V0000205,2025-05-01,2025-05-02,Orthopedics,Medicaid,Wichita,Injury,1,12513.84,7204.63,0,60
+P000206,V0000206,2025-11-02,2025-11-04,Emergency,Medicare,Wichita,Cardiac,2,900.0,789.85,0,75
+P000207,V0000207,2025-05-07,2025-05-17,Neurology,Commercial,Kansas City,Neurological,10,11092.72,9453.6,0,86
+P000208,V0000208,2025-10-10,2025-10-13,Oncology,Medicaid,Overland Park,Neurological,3,5137.57,4218.16,1,80
+P000209,V0000209,2025-02-23,2025-02-26,Emergency,Medicaid,Kansas City,Cardiac,3,10717.0,6078.09,0,70
+P000210,V0000210,2025-02-19,2025-02-20,Neurology,Self Pay,Wichita,Cardiac,1,9102.48,5468.44,1,87
+P000211,V0000211,2025-04-30,2025-05-07,Cardiology,Self Pay,Wichita,Cancer Care,7,6789.68,5211.54,0,84
+P000212,V0000212,2025-12-12,2025-12-19,Cardiology,Commercial,Topeka,Injury,7,11598.81,10407.93,0,81
+P000213,V0000213,2025-05-24,2025-05-25,Oncology,Medicaid,Topeka,Injury,1,10884.29,8431.69,0,73
+P000214,V0000214,2025-05-14,2025-05-18,Cardiology,Self Pay,Overland Park,Cardiac,4,5964.1,3575.29,1,80
+P000215,V0000215,2025-05-06,2025-05-10,Cardiology,Medicare,Topeka,Cancer Care,4,7588.37,5256.99,0,83
+P000216,V0000216,2025-04-07,2025-04-08,Orthopedics,Commercial,Wichita,Injury,1,3874.35,2140.52,0,97
+P000217,V0000217,2025-05-06,2025-05-08,Oncology,Medicare,Kansas City,General Illness,2,6291.68,5278.66,0,76
+P000218,V0000218,2025-08-26,2025-08-30,Emergency,Commercial,Kansas City,Neurological,4,10018.08,7159.97,0,68
+P000219,V0000219,2025-04-29,2025-05-01,Neurology,Medicaid,Kansas City,Injury,2,4833.58,3700.12,0,90
+P000220,V0000220,2025-04-30,2025-05-14,Emergency,Commercial,Overland Park,Cancer Care,14,8286.01,6142.08,0,85
+P000221,V0000221,2025-10-26,2025-10-27,Cardiology,Commercial,Topeka,Cancer Care,1,11543.83,8516.37,0,89
+P000222,V0000222,2025-04-02,2025-04-06,Neurology,Medicaid,Kansas City,Respiratory,4,6384.49,3586.6,0,87
+P000223,V0000223,2025-11-23,2025-11-24,Oncology,Medicaid,Overland Park,Respiratory,1,8735.31,7855.2,0,82
+P000224,V0000224,2025-07-08,2025-07-09,Orthopedics,Medicare,Kansas City,Cardiac,1,5155.36,3764.41,0,80
+P000225,V0000225,2025-05-11,2025-05-14,Emergency,Medicare,Kansas City,Injury,3,8437.95,6325.76,0,73
+P000226,V0000226,2025-07-29,2025-08-02,General Medicine,Medicaid,Overland Park,Cancer Care,4,6462.73,5447.35,0,81
+P000227,V0000227,2025-06-09,2025-06-16,Emergency,Medicare,Kansas City,Neurological,7,6155.87,4492.79,0,82
+P000228,V0000228,2025-10-08,2025-10-11,Neurology,Commercial,Wichita,Respiratory,3,7329.76,4824.9,1,69
+P000229,V0000229,2025-07-22,2025-07-26,General Medicine,Medicare,Kansas City,General Illness,4,8648.35,7152.77,0,78
+P000230,V0000230,2025-03-25,2025-03-31,Neurology,Medicaid,Wichita,Injury,6,8437.83,5143.85,0,98
+P000231,V0000231,2025-12-08,2025-12-17,Orthopedics,Self Pay,Kansas City,Injury,9,11000.26,7011.02,0,78
+P000232,V0000232,2025-10-18,2025-10-23,Orthopedics,Self Pay,Wichita,Respiratory,5,6240.19,3733.28,0,95
+P000233,V0000233,2025-07-06,2025-07-08,General Medicine,Medicare,Wichita,General Illness,2,13414.56,11451.7,1,64
+P000234,V0000234,2025-07-27,2025-07-29,Cardiology,Commercial,Wichita,Cardiac,2,10730.59,6984.99,0,80
+P000235,V0000235,2025-08-05,2025-08-11,Emergency,Commercial,Wichita,Cancer Care,6,13123.61,10057.22,0,77
+P000236,V0000236,2025-07-06,2025-07-07,Neurology,Medicare,Overland Park,Respiratory,1,6763.85,4794.13,0,89
+P000237,V0000237,2025-01-27,2025-02-01,Oncology,Medicare,Wichita,Respiratory,5,3466.43,3090.84,0,87
+P000238,V0000238,2025-10-21,2025-10-25,Oncology,Medicaid,Overland Park,Cardiac,4,11306.63,8884.61,0,84
+P000239,V0000239,2025-06-28,2025-07-02,Orthopedics,Medicare,Overland Park,Respiratory,4,9560.1,6537.81,1,75
+P000240,V0000240,2025-02-25,2025-02-26,Neurology,Self Pay,Overland Park,Injury,1,10813.07,6680.79,0,65
+P000241,V0000241,2025-03-06,2025-03-07,Emergency,Self Pay,Topeka,Respiratory,1,12335.34,9009.51,0,85
+P000242,V0000242,2025-11-08,2025-11-18,General Medicine,Self Pay,Kansas City,General Illness,10,7065.93,5334.41,1,71
+P000243,V0000243,2025-11-14,2025-11-16,General Medicine,Medicare,Overland Park,Cancer Care,2,7231.42,6384.15,0,88
+P000244,V0000244,2025-07-27,2025-07-31,Oncology,Medicare,Wichita,Cardiac,4,9076.25,6009.09,0,91
+P000245,V0000245,2025-10-17,2025-10-18,Cardiology,Commercial,Wichita,Cancer Care,1,12397.78,7680.67,0,84
+P000246,V0000246,2025-03-22,2025-03-23,Neurology,Medicaid,Kansas City,Cardiac,1,10284.23,6639.09,0,67
+P000247,V0000247,2025-05-07,2025-05-15,General Medicine,Medicare,Kansas City,Cancer Care,8,6959.2,4517.0,1,86
+P000248,V0000248,2025-12-11,2025-12-12,Emergency,Medicaid,Kansas City,Neurological,1,11757.72,9568.62,0,74
+P000249,V0000249,2025-11-03,2025-11-04,Neurology,Medicaid,Wichita,Injury,1,7262.84,6495.49,0,91
+P000250,V0000250,2025-10-26,2025-10-27,Cardiology,Self Pay,Wichita,General Illness,1,9458.96,7455.04,0,87
+P000251,V0000251,2025-07-08,2025-07-11,Neurology,Self Pay,Overland Park,Respiratory,3,7245.64,4752.81,0,92
+P000252,V0000252,2025-01-02,2025-01-03,Oncology,Self Pay,Wichita,Cardiac,1,10531.02,6620.59,0,91
+P000253,V0000253,2025-08-17,2025-08-19,Oncology,Self Pay,Overland Park,Neurological,2,4808.03,3301.77,1,76
+P000254,V0000254,2025-07-24,2025-07-26,Emergency,Commercial,Overland Park,Injury,2,4862.2,3863.35,0,93
+P000255,V0000255,2025-08-09,2025-08-14,Orthopedics,Commercial,Wichita,Cancer Care,5,7298.26,4327.25,0,73
+P000256,V0000256,2025-09-19,2025-09-22,General Medicine,Commercial,Kansas City,General Illness,3,4740.62,3128.99,0,80
+P000257,V0000257,2025-03-08,2025-03-10,Emergency,Medicaid,Kansas City,Respiratory,2,7407.74,6514.7,0,96
+P000258,V0000258,2025-09-16,2025-09-18,Neurology,Medicare,Kansas City,Respiratory,2,10021.4,7380.06,0,84
+P000259,V0000259,2025-11-11,2025-11-12,General Medicine,Commercial,Overland Park,Cardiac,1,14325.05,9096.93,0,75
+P000260,V0000260,2025-09-09,2025-09-11,Orthopedics,Medicare,Overland Park,Respiratory,2,6697.85,5351.91,1,88
+P000261,V0000261,2025-06-29,2025-06-30,Oncology,Medicaid,Overland Park,Injury,1,11367.9,7825.86,0,70
+P000262,V0000262,2025-11-11,2025-11-17,Orthopedics,Self Pay,Overland Park,Injury,6,15426.87,10045.21,0,83
+P000263,V0000263,2025-09-15,2025-09-18,Neurology,Medicare,Topeka,Cancer Care,3,4876.8,2696.22,0,74
+P000264,V0000264,2025-09-17,2025-09-20,Cardiology,Medicaid,Topeka,Respiratory,3,9546.35,7528.97,0,84
+P000265,V0000265,2025-04-12,2025-04-14,Cardiology,Self Pay,Overland Park,General Illness,2,11526.98,7776.55,0,82
+P000266,V0000266,2025-05-23,2025-05-28,General Medicine,Medicaid,Wichita,Cardiac,5,3946.41,2489.51,1,72
+P000267,V0000267,2025-05-16,2025-05-19,Emergency,Commercial,Topeka,Neurological,3,13072.71,11027.11,0,80
+P000268,V0000268,2025-10-12,2025-10-13,Oncology,Commercial,Topeka,Cancer Care,1,9400.43,6907.17,0,89
+P000269,V0000269,2025-11-19,2025-11-28,Neurology,Medicaid,Topeka,Neurological,9,8669.0,5691.89,0,98
+P000270,V0000270,2025-07-08,2025-07-14,Oncology,Medicare,Topeka,Injury,6,11260.07,8587.22,0,100
+P000271,V0000271,2025-02-11,2025-02-15,Neurology,Medicare,Overland Park,Cancer Care,4,7673.66,5868.66,1,85
+P000272,V0000272,2025-01-25,2025-01-27,Orthopedics,Medicaid,Topeka,General Illness,2,11095.5,9390.3,1,80
+P000273,V0000273,2025-10-27,2025-10-28,General Medicine,Medicaid,Kansas City,General Illness,1,9103.43,7852.97,1,79
+P000274,V0000274,2025-01-18,2025-01-19,Cardiology,Medicare,Topeka,Cancer Care,1,6630.7,4761.12,0,88
+P000275,V0000275,2025-11-17,2025-11-24,Neurology,Self Pay,Topeka,Respiratory,7,7336.33,4503.96,0,96
+P000276,V0000276,2025-03-09,2025-03-13,Neurology,Medicare,Kansas City,Respiratory,4,10555.16,7651.87,0,86
+P000277,V0000277,2025-01-28,2025-02-01,Emergency,Medicaid,Topeka,Respiratory,4,14012.89,8066.83,0,80
+P000278,V0000278,2025-09-25,2025-09-26,Orthopedics,Medicare,Wichita,Cancer Care,1,8412.33,6710.6,0,71
+P000279,V0000279,2025-06-04,2025-06-05,Oncology,Medicare,Overland Park,Injury,1,9824.7,5577.15,0,74
+P000280,V0000280,2025-11-16,2025-11-17,Neurology,Medicare,Overland Park,Respiratory,1,8418.08,6217.05,0,74
+P000281,V0000281,2025-05-05,2025-05-06,General Medicine,Medicare,Wichita,Respiratory,1,2768.95,1586.49,0,84
+P000282,V0000282,2025-02-02,2025-02-09,General Medicine,Medicare,Topeka,Neurological,7,4667.33,3361.3,0,89
+P000283,V0000283,2025-05-16,2025-05-20,Emergency,Commercial,Topeka,Cancer Care,4,5650.39,4968.55,0,83
+P000284,V0000284,2025-11-27,2025-11-28,Oncology,Self Pay,Wichita,Cardiac,1,11215.73,6213.95,0,73
+P000285,V0000285,2025-03-26,2025-03-27,Emergency,Commercial,Kansas City,Cancer Care,1,6612.35,4287.38,1,73
+P000286,V0000286,2025-01-13,2025-01-15,Neurology,Medicare,Overland Park,Cardiac,2,10014.09,5641.39,0,78
+P000287,V0000287,2025-01-30,2025-02-03,Emergency,Commercial,Overland Park,Cardiac,4,9858.24,8783.21,0,92
+P000288,V0000288,2025-07-31,2025-08-02,Cardiology,Self Pay,Overland Park,Cancer Care,2,7848.55,4552.58,0,74
+P000289,V0000289,2025-06-08,2025-06-11,Emergency,Medicaid,Kansas City,General Illness,3,1681.93,1501.85,0,84
+P000290,V0000290,2025-09-02,2025-09-05,General Medicine,Commercial,Wichita,Neurological,3,9234.17,5130.96,0,82
+P000291,V0000291,2025-08-27,2025-09-01,Emergency,Self Pay,Overland Park,Cardiac,5,8509.86,6464.37,0,78
+P000292,V0000292,2025-02-23,2025-03-01,Orthopedics,Medicare,Kansas City,Respiratory,6,11457.02,8040.3,0,78
+P000293,V0000293,2025-06-21,2025-06-23,General Medicine,Medicaid,Kansas City,Injury,2,9090.14,5158.22,0,88
+P000294,V0000294,2025-11-22,2025-11-25,Oncology,Self Pay,Topeka,Injury,3,9584.99,6453.65,0,80
+P000295,V0000295,2025-11-25,2025-11-28,Cardiology,Commercial,Kansas City,Cardiac,3,18680.1,12244.58,0,84
+P000296,V0000296,2025-05-14,2025-05-20,Cardiology,Medicare,Overland Park,General Illness,6,10198.93,9109.94,0,85
+P000297,V0000297,2025-06-17,2025-06-19,Cardiology,Self Pay,Topeka,Cancer Care,2,2602.81,1711.2,0,68
+P000298,V0000298,2025-05-03,2025-05-07,Neurology,Self Pay,Wichita,Cancer Care,4,9146.81,7216.42,1,80
+P000299,V0000299,2025-12-24,2026-01-03,Emergency,Commercial,Wichita,General Illness,10,16402.25,13248.64,0,92
+P000300,V0000300,2025-04-30,2025-05-01,Oncology,Medicaid,Overland Park,Neurological,1,8835.06,7552.72,1,75
+P000301,V0000301,2025-11-15,2025-11-18,Oncology,Commercial,Overland Park,Cardiac,3,5637.67,4716.82,0,60
+P000302,V0000302,2025-01-17,2025-01-31,Emergency,Commercial,Kansas City,Cancer Care,14,11071.08,6556.14,0,78
+P000303,V0000303,2025-03-24,2025-03-25,Orthopedics,Medicare,Kansas City,Respiratory,1,9444.84,8275.66,0,83
+P000304,V0000304,2025-01-22,2025-02-03,Cardiology,Commercial,Kansas City,General Illness,12,8527.78,5704.78,0,73
+P000305,V0000305,2025-01-24,2025-01-25,Emergency,Medicaid,Overland Park,Cancer Care,1,6031.23,4894.49,0,74
+P000306,V0000306,2025-12-07,2025-12-08,Emergency,Self Pay,Kansas City,Cardiac,1,10866.96,8175.12,0,76
+P000307,V0000307,2025-04-16,2025-04-24,Cardiology,Commercial,Kansas City,Respiratory,8,6164.17,4954.14,0,87
+P000308,V0000308,2025-11-21,2025-11-25,Emergency,Medicaid,Wichita,Respiratory,4,6188.06,3619.9,0,98
+P000309,V0000309,2025-03-09,2025-03-11,Emergency,Medicare,Topeka,Injury,2,8701.65,4833.66,0,82
+P000310,V0000310,2025-06-22,2025-06-24,Neurology,Medicaid,Kansas City,Injury,2,2102.78,1495.14,0,94
+P000311,V0000311,2025-05-12,2025-05-14,Orthopedics,Commercial,Topeka,Injury,2,9174.17,6898.6,0,76
+P000312,V0000312,2025-11-05,2025-11-13,Oncology,Self Pay,Topeka,Cancer Care,8,11032.18,6091.21,1,92
+P000313,V0000313,2025-01-16,2025-01-18,Neurology,Commercial,Wichita,Cancer Care,2,6498.1,4840.47,0,83
+P000314,V0000314,2025-02-20,2025-03-01,Orthopedics,Self Pay,Kansas City,Cancer Care,9,6034.29,3438.02,0,80
+P000315,V0000315,2025-10-17,2025-10-19,Cardiology,Commercial,Topeka,Cardiac,2,11037.3,8560.05,0,77
+P000316,V0000316,2025-08-12,2025-08-13,Emergency,Medicare,Topeka,Respiratory,1,9832.31,6846.92,1,85
+P000317,V0000317,2025-01-03,2025-01-05,Orthopedics,Self Pay,Kansas City,Neurological,2,9728.0,7100.34,0,57
+P000318,V0000318,2025-12-22,2025-12-25,Cardiology,Self Pay,Topeka,Cancer Care,3,11044.05,8230.01,0,73
+P000319,V0000319,2025-05-14,2025-05-19,Oncology,Medicare,Topeka,Cardiac,5,7557.08,4727.22,0,77
+P000320,V0000320,2025-12-25,2025-12-26,Cardiology,Self Pay,Overland Park,Respiratory,1,1971.95,1506.91,0,71
+P000321,V0000321,2025-11-22,2025-11-23,Emergency,Self Pay,Kansas City,General Illness,1,9920.67,8610.59,1,83
+P000322,V0000322,2025-06-17,2025-06-21,Orthopedics,Commercial,Wichita,Neurological,4,6544.96,5467.33,0,84
+P000323,V0000323,2025-02-14,2025-02-17,Neurology,Commercial,Topeka,Cardiac,3,2516.38,2104.97,0,86
+P000324,V0000324,2025-06-05,2025-06-08,Orthopedics,Self Pay,Overland Park,Neurological,3,6410.62,4013.03,0,83
+P000325,V0000325,2025-11-19,2025-11-24,Cardiology,Self Pay,Overland Park,Cancer Care,5,8284.7,4883.98,0,74
+P000326,V0000326,2025-11-01,2025-11-04,General Medicine,Commercial,Topeka,Cancer Care,3,11940.75,7038.09,1,65
+P000327,V0000327,2025-06-17,2025-06-20,Oncology,Medicare,Wichita,General Illness,3,4479.89,2710.35,0,75
+P000328,V0000328,2025-10-11,2025-10-14,General Medicine,Medicaid,Overland Park,Neurological,3,4488.76,3674.86,0,84
+P000329,V0000329,2025-08-13,2025-08-21,General Medicine,Medicaid,Overland Park,Cardiac,8,9081.6,5009.02,0,87
+P000330,V0000330,2025-06-21,2025-06-24,Neurology,Medicare,Overland Park,Injury,3,6276.01,5588.34,0,89
+P000331,V0000331,2025-06-04,2025-06-06,General Medicine,Medicare,Overland Park,Cardiac,2,6717.47,3886.04,1,75
+P000332,V0000332,2025-06-17,2025-06-21,Oncology,Medicaid,Overland Park,Cardiac,4,6022.91,5394.82,0,81
+P000333,V0000333,2025-06-17,2025-06-18,Cardiology,Medicaid,Kansas City,Cardiac,1,10996.93,9861.9,0,89
+P000334,V0000334,2025-12-03,2025-12-04,Emergency,Medicare,Wichita,Cardiac,1,9161.71,5788.41,0,68
+P000335,V0000335,2025-03-17,2025-03-19,Orthopedics,Medicaid,Wichita,Injury,2,7380.13,4496.49,0,85
+P000336,V0000336,2025-04-11,2025-04-16,Emergency,Commercial,Topeka,Cardiac,5,6020.87,4650.45,0,69
+P000337,V0000337,2025-07-18,2025-07-24,Neurology,Commercial,Kansas City,Neurological,6,13082.17,8085.57,0,71
+P000338,V0000338,2025-08-12,2025-08-16,General Medicine,Medicare,Topeka,Neurological,4,7290.09,6201.7,0,75
+P000339,V0000339,2025-01-12,2025-01-21,Cardiology,Medicaid,Wichita,Respiratory,9,6562.78,3969.16,1,85
+P000340,V0000340,2025-05-05,2025-05-10,Neurology,Self Pay,Overland Park,General Illness,5,5740.27,3233.82,1,82
+P000341,V0000341,2025-12-01,2025-12-02,General Medicine,Medicare,Overland Park,General Illness,1,7055.3,5179.2,0,80
+P000342,V0000342,2025-03-05,2025-03-06,Neurology,Self Pay,Topeka,Injury,1,5750.64,4921.22,0,76
+P000343,V0000343,2025-11-18,2025-11-19,General Medicine,Commercial,Wichita,Cardiac,1,9510.44,6598.35,0,95
+P000344,V0000344,2025-07-24,2025-07-31,General Medicine,Medicare,Topeka,Neurological,7,7528.12,4320.0,0,81
+P000345,V0000345,2025-09-05,2025-09-10,Neurology,Commercial,Wichita,Cancer Care,5,8777.02,4991.86,0,81
+P000346,V0000346,2025-12-12,2025-12-14,General Medicine,Medicare,Topeka,Respiratory,2,9925.14,7180.63,0,74
+P000347,V0000347,2025-07-19,2025-07-21,Neurology,Commercial,Kansas City,Injury,2,10715.59,8661.23,0,80
+P000348,V0000348,2025-10-06,2025-10-07,Cardiology,Medicare,Overland Park,Cancer Care,1,5238.85,4495.68,0,74
+P000349,V0000349,2025-06-28,2025-07-04,Emergency,Self Pay,Overland Park,General Illness,6,6307.38,5016.51,1,80
+P000350,V0000350,2025-09-01,2025-09-02,Oncology,Commercial,Topeka,Cancer Care,1,5934.5,4089.82,0,88
+P000351,V0000351,2025-06-25,2025-07-06,Neurology,Self Pay,Overland Park,General Illness,11,12826.16,9077.88,0,78
+P000352,V0000352,2025-04-05,2025-04-06,Neurology,Commercial,Topeka,General Illness,1,14818.62,9934.37,0,100
+P000353,V0000353,2025-01-29,2025-01-31,Orthopedics,Medicaid,Wichita,Neurological,2,9196.42,7529.21,0,92
+P000354,V0000354,2025-02-01,2025-02-04,Emergency,Commercial,Wichita,Neurological,3,7135.45,4056.36,0,83
+P000355,V0000355,2025-11-18,2025-11-19,General Medicine,Medicaid,Topeka,Respiratory,1,8959.37,5665.7,0,94
+P000356,V0000356,2025-04-25,2025-04-26,Orthopedics,Self Pay,Overland Park,Neurological,1,5952.71,5140.2,0,84
+P000357,V0000357,2025-08-25,2025-08-26,Cardiology,Medicare,Overland Park,Respiratory,1,3430.35,2130.81,0,82
+P000358,V0000358,2025-11-21,2025-11-22,Cardiology,Self Pay,Overland Park,Cardiac,1,6944.62,5042.97,0,81
+P000359,V0000359,2025-06-30,2025-07-04,General Medicine,Self Pay,Wichita,Injury,4,9747.27,6605.28,0,80
+P000360,V0000360,2025-10-08,2025-10-11,General Medicine,Medicare,Wichita,Injury,3,900.0,538.24,0,79
+P000361,V0000361,2025-04-28,2025-05-05,Orthopedics,Self Pay,Topeka,Neurological,7,6489.66,5399.3,0,87
+P000362,V0000362,2025-12-14,2025-12-16,Cardiology,Self Pay,Kansas City,General Illness,2,5916.73,3923.44,0,79
+P000363,V0000363,2025-05-24,2025-05-29,Orthopedics,Medicare,Topeka,Injury,5,9618.63,6432.12,1,81
+P000364,V0000364,2025-09-03,2025-09-04,Neurology,Self Pay,Kansas City,General Illness,1,5540.0,3661.87,0,85
+P000365,V0000365,2025-07-05,2025-07-11,Cardiology,Medicaid,Wichita,Respiratory,6,10771.4,7543.06,0,96
+P000366,V0000366,2025-02-13,2025-02-14,Oncology,Medicaid,Overland Park,Cancer Care,1,5806.24,4990.24,0,82
+P000367,V0000367,2025-06-26,2025-06-28,General Medicine,Commercial,Kansas City,Cardiac,2,6358.48,4408.86,0,72
+P000368,V0000368,2025-02-06,2025-02-22,General Medicine,Medicaid,Topeka,Cancer Care,16,6281.3,5458.42,0,74
+P000369,V0000369,2025-02-21,2025-03-02,Oncology,Medicare,Overland Park,Cardiac,9,4317.23,3450.41,0,70
+P000370,V0000370,2025-08-20,2025-08-25,Orthopedics,Medicare,Overland Park,Neurological,5,5809.34,3812.53,0,71
+P000371,V0000371,2025-10-01,2025-10-02,Cardiology,Commercial,Topeka,Cardiac,1,7735.73,4332.62,1,88
+P000372,V0000372,2025-09-11,2025-09-15,General Medicine,Medicare,Kansas City,General Illness,4,10987.72,6795.1,0,67
+P000373,V0000373,2025-08-13,2025-08-14,General Medicine,Commercial,Kansas City,Injury,1,8525.02,6056.41,0,88
+P000374,V0000374,2025-08-03,2025-08-07,Cardiology,Medicare,Wichita,Neurological,4,7480.62,6635.44,0,80
+P000375,V0000375,2025-10-13,2025-10-14,Emergency,Self Pay,Wichita,Cardiac,1,9659.24,5736.97,0,96
+P000376,V0000376,2025-12-25,2025-12-26,Neurology,Medicare,Wichita,Cardiac,1,7596.55,4184.62,0,69
+P000377,V0000377,2025-10-04,2025-10-05,Oncology,Commercial,Overland Park,Injury,1,7219.78,5001.75,0,94
+P000378,V0000378,2025-08-28,2025-08-29,General Medicine,Self Pay,Topeka,Neurological,1,7416.51,5429.88,0,84
+P000379,V0000379,2025-07-11,2025-07-12,Neurology,Self Pay,Kansas City,Cardiac,1,4981.72,3462.79,0,89
+P000380,V0000380,2025-11-23,2025-11-26,Orthopedics,Commercial,Kansas City,Cancer Care,3,8888.22,7998.71,0,82
+P000381,V0000381,2025-01-24,2025-01-25,General Medicine,Medicaid,Kansas City,Cancer Care,1,10224.29,5813.2,0,58
+P000382,V0000382,2025-09-05,2025-09-12,Neurology,Medicare,Kansas City,Cardiac,7,10737.94,7262.32,0,68
+P000383,V0000383,2025-08-01,2025-08-02,General Medicine,Medicare,Topeka,Respiratory,1,10925.64,6969.42,0,81
+P000384,V0000384,2025-12-04,2025-12-18,Orthopedics,Medicaid,Wichita,Cancer Care,14,11170.21,10021.28,0,69
+P000385,V0000385,2025-10-11,2025-10-14,Cardiology,Medicaid,Wichita,Injury,3,8352.06,6430.98,0,69
+P000386,V0000386,2025-08-05,2025-08-08,Orthopedics,Commercial,Topeka,Injury,3,7396.47,6581.41,0,89
+P000387,V0000387,2025-07-01,2025-07-14,Neurology,Self Pay,Topeka,Cancer Care,13,9607.8,7992.77,0,87
+P000388,V0000388,2025-05-20,2025-05-21,Oncology,Medicaid,Overland Park,General Illness,1,10335.89,7709.45,0,96
+P000389,V0000389,2025-09-10,2025-09-14,Emergency,Medicaid,Overland Park,Injury,4,9620.02,8428.27,0,73
+P000390,V0000390,2025-06-03,2025-06-04,Cardiology,Commercial,Kansas City,Neurological,1,14735.18,11133.85,0,83
+P000391,V0000391,2025-10-11,2025-10-13,Neurology,Commercial,Wichita,Injury,2,8655.86,5962.49,0,88
+P000392,V0000392,2025-02-25,2025-02-27,Emergency,Commercial,Overland Park,Neurological,2,5196.22,4623.97,0,91
+P000393,V0000393,2025-11-08,2025-11-16,General Medicine,Commercial,Wichita,Cancer Care,8,7857.09,6978.49,1,92
+P000394,V0000394,2025-03-17,2025-03-22,General Medicine,Commercial,Overland Park,Respiratory,5,10053.73,8848.83,0,89
+P000395,V0000395,2025-12-08,2025-12-16,General Medicine,Self Pay,Overland Park,Respiratory,8,9739.93,7002.46,1,73
+P000396,V0000396,2025-12-06,2025-12-09,Cardiology,Commercial,Wichita,Respiratory,3,6191.75,4611.01,0,62
+P000397,V0000397,2025-12-02,2025-12-07,Emergency,Medicaid,Overland Park,Injury,5,8373.65,6667.01,0,88
+P000398,V0000398,2025-10-15,2025-10-21,General Medicine,Medicaid,Topeka,Cardiac,6,4831.86,2668.07,0,81
+P000399,V0000399,2025-08-04,2025-08-08,Emergency,Medicaid,Kansas City,Neurological,4,2321.61,1999.53,0,83
+P000400,V0000400,2025-10-17,2025-10-25,General Medicine,Commercial,Wichita,Cancer Care,8,8610.42,5026.92,0,91
+P000401,V0000401,2025-09-25,2025-09-30,Emergency,Commercial,Wichita,Cancer Care,5,3604.44,2921.03,0,86
+P000402,V0000402,2025-12-23,2025-12-28,Neurology,Self Pay,Kansas City,Respiratory,5,7300.29,4355.61,0,100
+P000403,V0000403,2025-12-15,2025-12-17,Neurology,Medicare,Wichita,Neurological,2,12352.68,8853.29,0,87
+P000404,V0000404,2025-10-08,2025-10-12,Emergency,Commercial,Wichita,Cardiac,4,5737.44,4892.82,1,71
+P000405,V0000405,2025-03-19,2025-03-25,General Medicine,Commercial,Wichita,Respiratory,6,6877.4,6088.33,0,83
+P000406,V0000406,2025-01-05,2025-01-11,General Medicine,Commercial,Kansas City,Cardiac,6,6992.43,5775.8,0,90
+P000407,V0000407,2025-03-04,2025-03-06,Cardiology,Self Pay,Kansas City,Injury,2,2559.93,1674.41,0,80
+P000408,V0000408,2025-10-19,2025-10-20,Cardiology,Self Pay,Overland Park,Respiratory,1,11266.57,7637.98,0,83
+P000409,V0000409,2025-07-07,2025-07-09,General Medicine,Medicare,Kansas City,Injury,2,9176.12,6230.13,0,77
+P000410,V0000410,2025-11-18,2025-11-19,Oncology,Self Pay,Wichita,General Illness,1,13525.83,9880.63,0,84
+P000411,V0000411,2025-05-11,2025-05-20,Emergency,Commercial,Kansas City,Respiratory,9,10120.49,7282.27,1,80
+P000412,V0000412,2025-01-08,2025-01-16,General Medicine,Commercial,Wichita,Injury,8,8005.18,5799.6,0,67
+P000413,V0000413,2025-06-09,2025-06-10,General Medicine,Medicare,Wichita,Cancer Care,1,8152.71,6912.25,0,87
+P000414,V0000414,2025-01-31,2025-02-09,Orthopedics,Medicaid,Wichita,Neurological,9,10812.72,7778.36,0,93
+P000415,V0000415,2025-12-13,2025-12-19,Cardiology,Medicare,Kansas City,Injury,6,2450.24,1762.3,0,79
+P000416,V0000416,2025-11-27,2025-12-04,Cardiology,Self Pay,Wichita,Neurological,7,8375.54,4889.18,0,82
+P000417,V0000417,2025-08-20,2025-08-27,Orthopedics,Medicaid,Topeka,Injury,7,8615.59,4972.34,1,79
+P000418,V0000418,2025-02-01,2025-02-06,Oncology,Medicaid,Kansas City,Cardiac,5,8243.02,6269.4,0,93
+P000419,V0000419,2025-11-04,2025-11-09,Orthopedics,Self Pay,Overland Park,Neurological,5,10176.96,8078.97,0,85
+P000420,V0000420,2025-07-18,2025-07-27,General Medicine,Self Pay,Overland Park,Neurological,9,6805.5,4353.52,0,84
+P000421,V0000421,2025-05-26,2025-06-01,General Medicine,Commercial,Topeka,Injury,6,8564.64,7395.89,0,88
+P000422,V0000422,2025-05-18,2025-05-22,Neurology,Medicare,Kansas City,Injury,4,10166.13,5608.33,0,83
+P000423,V0000423,2025-03-14,2025-03-19,Oncology,Medicare,Topeka,Cancer Care,5,6371.86,3946.19,0,74
+P000424,V0000424,2025-12-17,2025-12-18,Neurology,Medicaid,Kansas City,Cancer Care,1,4923.29,3655.38,0,89
+P000425,V0000425,2025-10-11,2025-10-12,Neurology,Self Pay,Overland Park,General Illness,1,5442.92,3880.82,0,93
+P000426,V0000426,2025-04-30,2025-05-04,Orthopedics,Commercial,Wichita,Neurological,4,10304.58,9021.23,0,71
+P000427,V0000427,2025-12-29,2026-01-01,Cardiology,Medicaid,Kansas City,Neurological,3,14314.53,8562.99,0,90
+P000428,V0000428,2025-08-24,2025-08-26,Oncology,Commercial,Topeka,Respiratory,2,11615.89,6952.74,0,74
+P000429,V0000429,2025-04-30,2025-05-01,Neurology,Medicaid,Topeka,Neurological,1,10067.9,7656.92,0,85
+P000430,V0000430,2025-09-17,2025-09-19,Oncology,Medicare,Overland Park,Cardiac,2,11433.22,7109.06,1,79
+P000431,V0000431,2025-04-09,2025-04-12,Emergency,Medicare,Topeka,Injury,3,7349.73,5411.57,0,86
+P000432,V0000432,2025-10-23,2025-10-24,Oncology,Medicaid,Wichita,Cancer Care,1,3099.49,2139.06,1,73
+P000433,V0000433,2025-03-18,2025-03-19,Cardiology,Commercial,Wichita,Injury,1,6694.79,3976.13,0,85
+P000434,V0000434,2025-02-24,2025-02-27,Orthopedics,Self Pay,Kansas City,Cardiac,3,6322.53,4496.6,0,91
+P000435,V0000435,2025-06-11,2025-06-13,Oncology,Commercial,Topeka,Injury,2,14215.19,11576.83,0,76
+P000436,V0000436,2025-09-23,2025-09-24,Oncology,Commercial,Kansas City,Respiratory,1,7734.3,6222.92,0,78
+P000437,V0000437,2025-04-15,2025-04-16,Oncology,Self Pay,Overland Park,Injury,1,7619.86,5260.56,0,86
+P000438,V0000438,2025-05-24,2025-05-26,Neurology,Commercial,Wichita,Cancer Care,2,12678.37,8302.9,1,79
+P000439,V0000439,2025-11-08,2025-11-11,Cardiology,Medicaid,Kansas City,Injury,3,9372.19,5512.36,0,90
+P000440,V0000440,2025-04-13,2025-04-16,Cardiology,Self Pay,Kansas City,Respiratory,3,12666.26,8697.21,0,84
+P000441,V0000441,2025-01-27,2025-01-30,Emergency,Medicaid,Wichita,Neurological,3,10276.67,8072.7,1,87
+P000442,V0000442,2025-02-02,2025-02-03,Oncology,Self Pay,Kansas City,General Illness,1,11015.86,9774.4,0,77
+P000443,V0000443,2025-02-16,2025-02-20,Orthopedics,Medicaid,Overland Park,General Illness,4,12624.59,8562.44,0,82
+P000444,V0000444,2025-02-15,2025-02-16,General Medicine,Self Pay,Overland Park,Neurological,1,7061.11,5449.87,0,87
+P000445,V0000445,2025-03-23,2025-03-27,Orthopedics,Medicare,Overland Park,Cardiac,4,7741.88,6250.6,0,100
+P000446,V0000446,2025-01-20,2025-01-22,Orthopedics,Medicaid,Kansas City,Cancer Care,2,10788.25,9517.61,0,87
+P000447,V0000447,2025-01-15,2025-01-17,Emergency,Medicaid,Wichita,Respiratory,2,9179.49,7147.35,0,78
+P000448,V0000448,2025-02-21,2025-02-25,Cardiology,Medicaid,Kansas City,Cardiac,4,11022.45,7591.15,0,78
+P000449,V0000449,2025-12-13,2025-12-17,General Medicine,Medicaid,Wichita,General Illness,4,2257.57,1924.16,0,90
+P000450,V0000450,2025-02-23,2025-02-24,Neurology,Medicaid,Topeka,Injury,1,12880.26,10493.44,0,76
+P000451,V0000451,2025-07-19,2025-07-20,Emergency,Medicaid,Wichita,Neurological,1,7739.99,5351.52,1,78
+P000452,V0000452,2025-03-28,2025-03-30,Neurology,Medicare,Overland Park,General Illness,2,4362.91,3855.4,0,90
+P000453,V0000453,2025-01-07,2025-01-08,Neurology,Medicare,Kansas City,Cardiac,1,12403.45,11048.06,0,77
+P000454,V0000454,2025-04-23,2025-04-26,Emergency,Medicaid,Overland Park,Neurological,3,13103.11,8139.44,0,71
+P000455,V0000455,2025-02-19,2025-02-20,Neurology,Commercial,Kansas City,Neurological,1,11606.05,9507.72,0,90
+P000456,V0000456,2025-06-23,2025-07-07,Orthopedics,Medicare,Wichita,Respiratory,14,8940.01,7562.77,0,79
+P000457,V0000457,2025-11-18,2025-11-22,Orthopedics,Medicare,Topeka,Cardiac,4,6428.63,5422.46,0,88
+P000458,V0000458,2025-01-30,2025-02-05,Cardiology,Self Pay,Overland Park,Neurological,6,7210.49,4112.97,1,87
+P000459,V0000459,2025-03-18,2025-03-19,Orthopedics,Self Pay,Wichita,Cardiac,1,8082.27,7124.49,0,93
+P000460,V0000460,2025-03-21,2025-03-22,Emergency,Medicaid,Topeka,Injury,1,10149.55,6271.3,0,71
+P000461,V0000461,2025-03-27,2025-03-31,Orthopedics,Self Pay,Kansas City,Injury,4,9602.23,5936.04,0,79
+P000462,V0000462,2025-08-22,2025-08-29,Neurology,Commercial,Overland Park,Cancer Care,7,12820.9,8149.15,0,87
+P000463,V0000463,2025-01-30,2025-02-01,General Medicine,Medicare,Wichita,Injury,2,2989.5,1711.44,0,84
+P000464,V0000464,2025-03-03,2025-03-09,Orthopedics,Medicare,Topeka,Neurological,6,3040.35,1923.38,0,85
+P000465,V0000465,2025-05-14,2025-05-16,Cardiology,Medicare,Kansas City,Neurological,2,7157.56,6147.84,1,77
+P000466,V0000466,2025-05-29,2025-06-01,Neurology,Medicare,Kansas City,General Illness,3,9456.27,5410.57,0,64
+P000467,V0000467,2025-05-31,2025-06-03,Cardiology,Commercial,Wichita,Cancer Care,3,12775.11,10435.73,0,71
+P000468,V0000468,2025-06-24,2025-06-25,Oncology,Medicare,Wichita,Respiratory,1,6943.74,6220.56,0,89
+P000469,V0000469,2025-09-27,2025-09-28,Orthopedics,Medicare,Topeka,Neurological,1,6522.45,5653.01,0,75
+P000470,V0000470,2025-01-21,2025-01-27,Neurology,Medicare,Topeka,Cancer Care,6,12364.85,9891.61,0,90
+P000471,V0000471,2025-04-03,2025-04-07,Cardiology,Medicare,Overland Park,General Illness,4,6820.79,5474.23,0,84
+P000472,V0000472,2025-03-31,2025-04-01,Cardiology,Commercial,Kansas City,Cancer Care,1,11853.37,6525.62,0,75
+P000473,V0000473,2025-09-11,2025-09-12,Orthopedics,Medicare,Overland Park,Cardiac,1,4681.27,3524.77,0,93
+P000474,V0000474,2025-11-10,2025-11-12,General Medicine,Medicare,Topeka,Cardiac,2,9270.58,8203.15,0,87
+P000475,V0000475,2025-01-06,2025-01-08,Emergency,Self Pay,Kansas City,Cancer Care,2,10829.65,8220.41,0,81
+P000476,V0000476,2025-06-27,2025-07-05,Orthopedics,Medicaid,Wichita,Respiratory,8,9932.63,8596.57,0,85
+P000477,V0000477,2025-01-08,2025-01-12,Neurology,Self Pay,Overland Park,General Illness,4,10701.52,9612.86,0,91
+P000478,V0000478,2025-05-17,2025-05-26,Cardiology,Medicare,Topeka,Respiratory,9,8066.39,5131.65,0,85
+P000479,V0000479,2025-03-25,2025-03-26,General Medicine,Medicaid,Kansas City,Injury,1,12921.42,7220.45,0,85
+P000480,V0000480,2025-09-24,2025-09-27,Neurology,Commercial,Kansas City,Injury,3,5224.85,2900.26,0,100
+P000481,V0000481,2025-05-06,2025-05-14,Orthopedics,Self Pay,Kansas City,Injury,8,10923.46,7849.11,0,87
+P000482,V0000482,2025-02-25,2025-03-02,General Medicine,Self Pay,Wichita,Cancer Care,5,9016.7,7071.83,0,86
+P000483,V0000483,2025-01-14,2025-01-17,Oncology,Medicare,Kansas City,Cardiac,3,9290.72,7013.43,0,82
+P000484,V0000484,2025-02-15,2025-02-17,Cardiology,Medicare,Overland Park,Respiratory,2,4866.83,3233.62,0,82
+P000485,V0000485,2025-06-09,2025-06-16,Orthopedics,Commercial,Kansas City,Respiratory,7,10074.36,7870.18,0,83
+P000486,V0000486,2025-12-24,2025-12-30,General Medicine,Medicare,Topeka,Respiratory,6,1745.74,1490.55,0,99
+P000487,V0000487,2025-11-03,2025-11-07,General Medicine,Self Pay,Overland Park,General Illness,4,6145.6,4446.55,0,86
+P000488,V0000488,2025-08-16,2025-08-17,Emergency,Medicaid,Kansas City,General Illness,1,5480.58,3399.58,0,90
+P000489,V0000489,2025-04-02,2025-04-06,Emergency,Medicaid,Kansas City,Neurological,4,8864.63,4885.85,0,88
+P000490,V0000490,2025-09-10,2025-09-11,Oncology,Medicaid,Kansas City,Respiratory,1,7003.18,4642.27,0,82
+P000491,V0000491,2025-03-04,2025-03-06,Neurology,Medicare,Overland Park,Cardiac,2,6418.96,4336.24,0,79
+P000492,V0000492,2025-03-17,2025-03-19,General Medicine,Self Pay,Wichita,Cardiac,2,10145.29,5966.24,0,88
+P000493,V0000493,2025-01-10,2025-01-11,General Medicine,Self Pay,Wichita,Cancer Care,1,13655.11,8036.36,0,93
+P000494,V0000494,2025-11-05,2025-11-06,Oncology,Commercial,Wichita,Respiratory,1,6620.62,5760.83,0,86
+P000495,V0000495,2025-07-05,2025-07-07,Orthopedics,Self Pay,Overland Park,Injury,2,10765.74,7213.7,0,81
+P000496,V0000496,2025-08-12,2025-08-18,Oncology,Medicaid,Wichita,Cancer Care,6,8492.12,6014.7,0,83
+P000497,V0000497,2025-01-28,2025-01-31,Orthopedics,Medicare,Topeka,Cardiac,3,3474.41,2209.71,0,88
+P000498,V0000498,2025-08-05,2025-08-07,General Medicine,Commercial,Topeka,Respiratory,2,11012.72,6666.17,0,80
+P000499,V0000499,2025-09-29,2025-10-03,Cardiology,Commercial,Topeka,Neurological,4,9541.8,6899.3,0,75
+P000500,V0000500,2025-04-13,2025-04-16,Oncology,Commercial,Overland Park,Cardiac,3,8493.17,5398.54,1,91
+P000501,V0000501,2025-08-04,2025-08-05,Neurology,Self Pay,Kansas City,Respiratory,1,7365.37,4499.93,0,72
+P000502,V0000502,2025-01-18,2025-01-23,General Medicine,Medicaid,Topeka,General Illness,5,4300.63,3602.04,0,85
+P000503,V0000503,2025-10-05,2025-10-09,Emergency,Commercial,Topeka,Respiratory,4,4803.32,3269.62,0,67
+P000504,V0000504,2025-09-24,2025-09-25,Emergency,Self Pay,Overland Park,Respiratory,1,5550.83,3494.41,0,84
+P000505,V0000505,2025-05-28,2025-06-02,Emergency,Medicaid,Topeka,General Illness,5,4517.81,4058.99,1,87
+P000506,V0000506,2025-03-27,2025-03-29,Emergency,Commercial,Topeka,Respiratory,2,6755.06,4160.69,0,70
+P000507,V0000507,2025-08-27,2025-08-31,Oncology,Medicare,Wichita,Respiratory,4,17764.04,11006.51,0,80
+P000508,V0000508,2025-09-19,2025-09-24,Cardiology,Medicaid,Wichita,Cancer Care,5,10308.62,7748.2,1,74
+P000509,V0000509,2025-05-28,2025-06-01,Orthopedics,Medicare,Kansas City,General Illness,4,6498.08,4414.27,0,79
+P000510,V0000510,2025-10-07,2025-10-11,Orthopedics,Self Pay,Overland Park,General Illness,4,9930.88,7265.32,0,90
+P000511,V0000511,2025-07-17,2025-07-28,Cardiology,Medicaid,Wichita,Cancer Care,11,6032.0,5204.09,0,78
+P000512,V0000512,2025-06-05,2025-06-10,Oncology,Self Pay,Wichita,Injury,5,7137.14,6216.3,0,76
+P000513,V0000513,2025-01-16,2025-01-17,Cardiology,Medicaid,Overland Park,Cardiac,1,11244.25,7607.81,0,82
+P000514,V0000514,2025-09-20,2025-09-21,Oncology,Self Pay,Wichita,Respiratory,1,10159.74,6118.58,0,93
+P000515,V0000515,2025-06-30,2025-07-03,Cardiology,Medicare,Topeka,Cancer Care,3,8561.12,7187.02,0,97
+P000516,V0000516,2025-06-16,2025-06-17,Neurology,Medicaid,Topeka,Cardiac,1,11479.45,7157.66,0,82
+P000517,V0000517,2025-06-01,2025-06-09,Emergency,Commercial,Overland Park,Cancer Care,8,11651.77,7739.65,0,83
+P000518,V0000518,2025-02-04,2025-02-06,Oncology,Medicaid,Wichita,General Illness,2,10076.0,5907.56,0,92
+P000519,V0000519,2025-02-01,2025-02-05,Oncology,Self Pay,Wichita,Injury,4,5646.36,4253.03,0,96
+P000520,V0000520,2025-02-25,2025-02-28,Oncology,Medicare,Overland Park,Neurological,3,8081.35,6768.8,0,85
+P000521,V0000521,2025-06-22,2025-07-02,General Medicine,Medicaid,Overland Park,General Illness,10,8228.98,6586.02,0,77
+P000522,V0000522,2025-04-14,2025-04-19,Oncology,Medicaid,Kansas City,General Illness,5,4669.59,3863.74,0,84
+P000523,V0000523,2025-09-01,2025-09-02,Orthopedics,Medicare,Wichita,Respiratory,1,3233.59,1973.61,0,76
+P000524,V0000524,2025-01-03,2025-01-09,Neurology,Commercial,Wichita,Neurological,6,6064.99,3778.55,0,89
+P000525,V0000525,2025-10-20,2025-10-22,Cardiology,Self Pay,Topeka,Cancer Care,2,7581.39,4186.33,0,83
+P000526,V0000526,2025-11-07,2025-11-13,Emergency,Self Pay,Wichita,General Illness,6,8199.41,5567.39,0,78
+P000527,V0000527,2025-08-23,2025-08-28,Orthopedics,Medicaid,Topeka,Injury,5,8575.59,6899.36,0,89
+P000528,V0000528,2025-07-20,2025-07-23,Oncology,Self Pay,Topeka,Respiratory,3,11271.18,9172.7,0,78
+P000529,V0000529,2025-09-13,2025-09-15,Neurology,Self Pay,Topeka,Cardiac,2,8976.7,7682.86,1,64
+P000530,V0000530,2025-10-02,2025-10-03,Orthopedics,Medicare,Wichita,Cancer Care,1,8038.56,6238.91,0,82
+P000531,V0000531,2025-07-13,2025-07-18,Oncology,Medicare,Kansas City,Injury,5,8035.25,6603.3,0,99
+P000532,V0000532,2025-06-15,2025-06-18,Oncology,Medicare,Topeka,Cardiac,3,8056.36,4478.49,0,65
+P000533,V0000533,2025-08-07,2025-08-08,Emergency,Commercial,Kansas City,Injury,1,9119.27,5575.71,0,78
+P000534,V0000534,2025-10-17,2025-10-25,Neurology,Medicaid,Topeka,Cancer Care,8,7461.04,4510.63,0,93
+P000535,V0000535,2025-11-14,2025-11-17,Neurology,Self Pay,Wichita,Neurological,3,8779.45,7423.38,0,75
+P000536,V0000536,2025-07-03,2025-07-05,Emergency,Medicaid,Wichita,Respiratory,2,5538.75,4193.32,0,89
+P000537,V0000537,2025-12-13,2025-12-14,Emergency,Medicare,Kansas City,Neurological,1,8748.36,7826.58,0,93
+P000538,V0000538,2025-07-11,2025-07-13,Oncology,Self Pay,Overland Park,Cardiac,2,8694.87,6445.16,0,78
+P000539,V0000539,2025-08-04,2025-08-05,Neurology,Self Pay,Wichita,Cancer Care,1,9110.8,8136.09,0,81
+P000540,V0000540,2025-10-28,2025-11-04,Orthopedics,Commercial,Overland Park,Injury,7,11597.88,6991.33,0,76
+P000541,V0000541,2025-06-12,2025-06-17,Orthopedics,Commercial,Topeka,Cancer Care,5,8426.95,6058.45,0,85
+P000542,V0000542,2025-03-31,2025-04-10,Emergency,Medicaid,Topeka,Cancer Care,10,8813.83,6195.21,0,71
+P000543,V0000543,2025-08-04,2025-08-06,General Medicine,Medicare,Topeka,Cancer Care,2,7867.3,4537.04,0,78
+P000544,V0000544,2025-04-17,2025-04-21,Oncology,Medicare,Wichita,Cardiac,4,3635.41,2725.9,0,81
+P000545,V0000545,2025-01-31,2025-02-01,General Medicine,Commercial,Topeka,Cancer Care,1,6616.02,3898.73,0,79
+P000546,V0000546,2025-11-20,2025-11-22,General Medicine,Commercial,Wichita,Respiratory,2,7830.48,6948.28,0,96
+P000547,V0000547,2025-01-02,2025-01-08,Orthopedics,Commercial,Topeka,Neurological,6,3508.51,2725.79,0,74
+P000548,V0000548,2025-02-20,2025-02-25,Oncology,Commercial,Kansas City,Cardiac,5,9791.25,5521.42,1,74
+P000549,V0000549,2025-03-31,2025-04-01,Neurology,Medicaid,Overland Park,Cancer Care,1,6464.64,4677.14,0,89
+P000550,V0000550,2025-04-12,2025-04-18,Neurology,Commercial,Overland Park,Cardiac,6,8946.41,5422.76,0,86
+P000551,V0000551,2025-09-23,2025-09-24,Oncology,Commercial,Kansas City,Respiratory,1,7530.37,5392.44,0,93
+P000552,V0000552,2025-02-08,2025-02-11,Cardiology,Self Pay,Wichita,Cancer Care,3,7322.15,4076.83,0,72
+P000553,V0000553,2025-08-09,2025-08-10,Emergency,Commercial,Topeka,Cardiac,1,10965.63,6606.62,1,77
+P000554,V0000554,2025-05-02,2025-05-06,Orthopedics,Medicaid,Overland Park,Respiratory,4,8551.65,5454.27,1,75
+P000555,V0000555,2025-05-17,2025-05-20,General Medicine,Commercial,Kansas City,Injury,3,7665.0,4254.49,0,69
+P000556,V0000556,2025-04-09,2025-04-13,Neurology,Self Pay,Kansas City,Respiratory,4,11946.83,7420.51,0,100
+P000557,V0000557,2025-04-23,2025-04-24,Neurology,Commercial,Wichita,Respiratory,1,8072.47,6169.31,0,74
+P000558,V0000558,2025-11-14,2025-11-19,Cardiology,Medicare,Overland Park,Respiratory,5,11982.79,8032.97,0,91
+P000559,V0000559,2025-03-23,2025-03-31,Oncology,Medicare,Topeka,Respiratory,8,8926.31,7476.39,0,73
+P000560,V0000560,2025-08-22,2025-08-23,Orthopedics,Self Pay,Topeka,Neurological,1,7493.01,4922.54,0,71
+P000561,V0000561,2025-02-04,2025-02-07,Cardiology,Self Pay,Overland Park,Neurological,3,11704.08,7789.16,0,82
+P000562,V0000562,2025-06-08,2025-06-09,Neurology,Self Pay,Kansas City,Cardiac,1,8293.77,7163.4,0,70
+P000563,V0000563,2025-02-14,2025-02-16,Cardiology,Medicare,Topeka,Neurological,2,8067.31,7209.06,0,85
+P000564,V0000564,2025-04-06,2025-04-07,Emergency,Medicaid,Wichita,Cancer Care,1,9562.65,7255.86,0,82
+P000565,V0000565,2025-07-05,2025-07-07,Emergency,Medicaid,Wichita,Injury,2,5987.0,3365.63,1,97
+P000566,V0000566,2025-07-26,2025-07-29,General Medicine,Commercial,Kansas City,Neurological,3,10314.21,6555.31,0,79
+P000567,V0000567,2025-06-29,2025-07-08,Oncology,Medicare,Wichita,Cardiac,9,6527.61,4621.03,0,84
+P000568,V0000568,2025-08-28,2025-08-31,Orthopedics,Medicaid,Overland Park,Neurological,3,9932.75,8922.68,0,80
+P000569,V0000569,2025-01-18,2025-01-23,Orthopedics,Commercial,Topeka,Cardiac,5,7236.51,5624.65,0,73
+P000570,V0000570,2025-05-04,2025-05-05,General Medicine,Medicare,Kansas City,Cardiac,1,900.0,745.59,0,84
+P000571,V0000571,2025-05-19,2025-05-22,Oncology,Medicare,Wichita,Neurological,3,8135.72,4565.68,0,80
+P000572,V0000572,2025-05-03,2025-05-08,Cardiology,Medicaid,Topeka,Cardiac,5,9581.54,5736.31,0,81
+P000573,V0000573,2025-07-27,2025-08-02,Neurology,Medicare,Topeka,Neurological,6,5860.08,4370.89,0,88
+P000574,V0000574,2025-09-16,2025-09-21,Cardiology,Medicare,Wichita,General Illness,5,6392.11,5638.53,0,67
+P000575,V0000575,2025-03-09,2025-03-12,General Medicine,Medicaid,Wichita,Cancer Care,3,8456.66,5378.69,0,62
+P000576,V0000576,2025-07-08,2025-07-10,Oncology,Medicare,Wichita,Cancer Care,2,10740.13,5968.46,1,75
+P000577,V0000577,2025-09-19,2025-09-23,Cardiology,Medicare,Kansas City,General Illness,4,11604.69,9639.14,0,97
+P000578,V0000578,2025-09-20,2025-09-25,Emergency,Medicaid,Wichita,Respiratory,5,5743.97,4512.67,0,89
+P000579,V0000579,2025-12-03,2025-12-11,General Medicine,Medicare,Topeka,Respiratory,8,5144.55,4025.83,0,85
+P000580,V0000580,2025-07-19,2025-07-21,General Medicine,Commercial,Overland Park,Cardiac,2,9533.74,6509.71,0,57
+P000581,V0000581,2025-06-14,2025-06-18,Cardiology,Commercial,Kansas City,Cancer Care,4,5204.12,3210.51,0,85
+P000582,V0000582,2025-07-05,2025-07-06,Oncology,Medicaid,Overland Park,Respiratory,1,12087.68,8610.99,0,71
+P000583,V0000583,2025-06-09,2025-06-15,Emergency,Medicare,Topeka,Cardiac,6,6564.5,5100.33,0,79
+P000584,V0000584,2025-07-24,2025-07-25,Orthopedics,Medicaid,Wichita,Neurological,1,11082.57,8397.99,0,79
+P000585,V0000585,2025-11-18,2025-11-21,General Medicine,Medicare,Topeka,Cardiac,3,9509.63,6447.22,0,79
+P000586,V0000586,2025-01-16,2025-01-22,Orthopedics,Medicaid,Wichita,Respiratory,6,8860.28,5023.6,0,92
+P000587,V0000587,2025-12-04,2025-12-09,General Medicine,Self Pay,Overland Park,Neurological,5,5492.55,3708.54,0,92
+P000588,V0000588,2025-06-30,2025-07-05,General Medicine,Commercial,Overland Park,Injury,5,6747.9,3839.74,0,98
+P000589,V0000589,2025-02-28,2025-03-04,Orthopedics,Medicare,Kansas City,Neurological,4,9005.11,5921.95,0,89
+P000590,V0000590,2025-01-21,2025-01-28,Oncology,Medicare,Wichita,Cardiac,7,6517.49,5471.74,1,96
+P000591,V0000591,2025-06-05,2025-06-08,Cardiology,Self Pay,Kansas City,Cancer Care,3,5824.51,4848.53,0,85
+P000592,V0000592,2025-06-09,2025-06-10,General Medicine,Medicare,Overland Park,Cancer Care,1,7927.42,6510.77,0,70
+P000593,V0000593,2025-09-12,2025-09-14,General Medicine,Medicaid,Wichita,General Illness,2,6297.31,5171.91,0,77
+P000594,V0000594,2025-12-17,2025-12-19,Oncology,Medicaid,Kansas City,Respiratory,2,7185.92,6454.8,0,69
+P000595,V0000595,2025-12-02,2025-12-06,Orthopedics,Commercial,Kansas City,Cardiac,4,7901.76,4453.22,0,69
+P000596,V0000596,2025-12-15,2025-12-19,Emergency,Commercial,Topeka,Cardiac,4,11813.76,10347.83,0,66
+P000597,V0000597,2025-06-26,2025-06-29,General Medicine,Commercial,Wichita,General Illness,3,10366.28,6748.67,0,65
+P000598,V0000598,2025-07-21,2025-07-22,General Medicine,Medicare,Topeka,Cancer Care,1,4863.04,4260.67,0,75
+P000599,V0000599,2025-02-16,2025-02-19,Orthopedics,Self Pay,Wichita,Injury,3,6939.82,4176.65,0,74
+P000600,V0000600,2025-12-21,2025-12-24,Oncology,Self Pay,Kansas City,General Illness,3,15147.21,12861.85,0,76
+P000601,V0000601,2025-12-24,2025-12-29,Cardiology,Self Pay,Overland Park,Neurological,5,5388.55,3302.69,0,92
+P000602,V0000602,2025-04-07,2025-04-08,Emergency,Medicaid,Overland Park,Cancer Care,1,7876.43,5396.2,0,96
+P000603,V0000603,2025-03-25,2025-03-27,General Medicine,Medicare,Topeka,Cardiac,2,7388.41,6476.17,0,89
+P000604,V0000604,2025-01-31,2025-02-05,Cardiology,Medicaid,Topeka,Neurological,5,7123.93,6106.41,1,78
+P000605,V0000605,2025-02-17,2025-02-21,Cardiology,Medicaid,Overland Park,Cardiac,4,8086.14,5728.64,0,64
+P000606,V0000606,2025-12-18,2025-12-25,General Medicine,Self Pay,Wichita,Cardiac,7,8269.02,5814.65,0,82
+P000607,V0000607,2025-12-28,2025-12-29,Cardiology,Commercial,Wichita,Cardiac,1,8225.9,7065.14,0,79
+P000608,V0000608,2025-11-25,2025-11-27,Orthopedics,Medicaid,Overland Park,General Illness,2,6531.84,4122.29,1,77
+P000609,V0000609,2025-03-14,2025-03-16,Oncology,Medicare,Topeka,General Illness,2,9231.48,7804.64,0,65
+P000610,V0000610,2025-03-02,2025-03-06,Oncology,Self Pay,Overland Park,General Illness,4,2737.23,2211.83,0,83
+P000611,V0000611,2025-12-08,2025-12-12,Cardiology,Self Pay,Wichita,Cardiac,4,7820.47,4781.13,0,80
+P000612,V0000612,2025-02-28,2025-03-06,General Medicine,Medicaid,Kansas City,Injury,6,6741.56,3999.09,0,80
+P000613,V0000613,2025-09-07,2025-09-11,Cardiology,Commercial,Kansas City,Injury,4,8793.58,6133.54,0,91
+P000614,V0000614,2025-06-05,2025-06-10,Cardiology,Commercial,Topeka,Neurological,5,12723.59,8989.02,0,83
+P000615,V0000615,2025-02-27,2025-02-28,Cardiology,Medicaid,Wichita,Neurological,1,7917.69,4792.99,0,88
+P000616,V0000616,2025-10-19,2025-10-27,Orthopedics,Medicaid,Overland Park,Cancer Care,8,12954.93,11571.67,0,82
+P000617,V0000617,2025-02-06,2025-02-07,Emergency,Commercial,Wichita,Neurological,1,13894.1,12397.68,0,96
+P000618,V0000618,2025-02-12,2025-02-13,General Medicine,Medicaid,Topeka,Respiratory,1,3902.31,3286.82,0,79
+P000619,V0000619,2025-11-27,2025-11-28,Neurology,Self Pay,Wichita,Cardiac,1,8153.36,5282.27,0,95
+P000620,V0000620,2025-10-06,2025-10-10,Orthopedics,Commercial,Topeka,Respiratory,4,7241.03,4797.53,0,91
+P000621,V0000621,2025-11-26,2025-11-30,Orthopedics,Medicaid,Overland Park,Respiratory,4,3903.1,2835.5,0,83
+P000622,V0000622,2025-03-12,2025-03-13,General Medicine,Commercial,Kansas City,Neurological,1,7673.64,5206.85,1,78
+P000623,V0000623,2025-03-16,2025-03-22,Orthopedics,Medicaid,Overland Park,General Illness,6,12372.24,10501.83,0,75
+P000624,V0000624,2025-09-27,2025-10-03,General Medicine,Medicare,Kansas City,General Illness,6,3175.82,2388.87,0,91
+P000625,V0000625,2025-06-08,2025-06-10,General Medicine,Medicaid,Wichita,Cardiac,2,900.0,552.56,0,97
+P000626,V0000626,2025-11-28,2025-11-29,Orthopedics,Medicaid,Overland Park,Injury,1,8690.36,7062.76,0,83
+P000627,V0000627,2025-03-11,2025-03-12,Oncology,Medicaid,Topeka,Cardiac,1,7766.69,6166.38,1,81
+P000628,V0000628,2025-01-30,2025-02-03,Emergency,Commercial,Wichita,Respiratory,4,5358.95,4481.52,1,84
+P000629,V0000629,2025-04-21,2025-04-27,Neurology,Self Pay,Wichita,General Illness,6,8945.99,7669.19,0,89
+P000630,V0000630,2025-03-22,2025-03-25,Orthopedics,Commercial,Overland Park,General Illness,3,6534.53,3703.0,1,87
+P000631,V0000631,2025-04-27,2025-04-28,Cardiology,Medicare,Wichita,General Illness,1,8137.16,6917.55,1,88
+P000632,V0000632,2025-07-25,2025-07-26,Emergency,Commercial,Wichita,Neurological,1,900.0,656.45,0,68
+P000633,V0000633,2025-04-08,2025-04-09,Cardiology,Medicaid,Kansas City,Respiratory,1,6094.5,4176.48,1,83
+P000634,V0000634,2025-11-09,2025-11-13,Oncology,Self Pay,Overland Park,Injury,4,5705.34,3875.89,0,100
+P000635,V0000635,2025-02-06,2025-02-11,General Medicine,Commercial,Wichita,Injury,5,10863.74,7509.57,0,91
+P000636,V0000636,2025-02-02,2025-02-08,Neurology,Commercial,Overland Park,General Illness,6,3294.26,2735.51,0,87
+P000637,V0000637,2025-03-26,2025-03-29,Neurology,Medicaid,Kansas City,Neurological,3,9281.36,7826.4,0,85
+P000638,V0000638,2025-10-16,2025-10-17,General Medicine,Medicaid,Overland Park,Neurological,1,12327.62,11057.79,0,84
+P000639,V0000639,2025-02-13,2025-02-20,Oncology,Medicaid,Wichita,Neurological,7,5318.31,3459.97,0,74
+P000640,V0000640,2025-10-01,2025-10-02,General Medicine,Medicare,Wichita,Cancer Care,1,8468.61,4708.87,0,85
+P000641,V0000641,2025-11-14,2025-11-16,Emergency,Commercial,Topeka,Cancer Care,2,4836.47,3900.2,1,76
+P000642,V0000642,2025-12-04,2025-12-05,Orthopedics,Self Pay,Topeka,Neurological,1,3445.56,3038.64,1,65
+P000643,V0000643,2025-12-03,2025-12-04,General Medicine,Medicare,Topeka,Injury,1,7670.99,4277.49,0,90
+P000644,V0000644,2025-09-29,2025-10-04,General Medicine,Commercial,Overland Park,Cardiac,5,4761.51,2802.67,0,74
+P000645,V0000645,2025-12-14,2025-12-24,General Medicine,Self Pay,Kansas City,Cardiac,10,13679.85,9855.33,1,78
+P000646,V0000646,2025-12-05,2025-12-06,Oncology,Medicaid,Wichita,Injury,1,11964.78,9008.27,0,88
+P000647,V0000647,2025-09-29,2025-10-03,Cardiology,Self Pay,Wichita,Injury,4,6111.83,3481.5,0,83
+P000648,V0000648,2025-02-28,2025-03-07,Cardiology,Medicare,Overland Park,Cancer Care,7,4587.32,4062.68,0,81
+P000649,V0000649,2025-02-27,2025-03-01,Cardiology,Medicaid,Kansas City,Cardiac,2,6066.19,4860.63,0,86
+P000650,V0000650,2025-09-29,2025-10-03,General Medicine,Medicaid,Wichita,Cardiac,4,7540.27,5933.73,0,87
+P000651,V0000651,2025-10-11,2025-10-13,Neurology,Medicare,Kansas City,General Illness,2,7703.79,5453.58,0,78
+P000652,V0000652,2025-09-20,2025-09-23,Oncology,Commercial,Wichita,General Illness,3,5453.91,3441.42,0,84
+P000653,V0000653,2025-02-07,2025-02-15,Neurology,Medicare,Kansas City,General Illness,8,10612.49,6035.31,0,87
+P000654,V0000654,2025-09-21,2025-09-24,Emergency,Self Pay,Wichita,Cancer Care,3,8393.33,5362.95,0,100
+P000655,V0000655,2025-03-29,2025-04-08,Cardiology,Self Pay,Kansas City,Cardiac,10,11072.09,8000.87,0,76
+P000656,V0000656,2025-07-11,2025-07-15,Oncology,Commercial,Wichita,Cardiac,4,12226.38,9322.88,0,84
+P000657,V0000657,2025-01-25,2025-01-27,Orthopedics,Commercial,Kansas City,General Illness,2,8928.13,7230.86,0,89
+P000658,V0000658,2025-11-01,2025-11-02,Cardiology,Self Pay,Topeka,Respiratory,1,1853.97,1624.81,1,69
+P000659,V0000659,2025-12-29,2026-01-02,Cardiology,Self Pay,Kansas City,Cancer Care,4,11300.6,7031.43,0,77
+P000660,V0000660,2025-04-14,2025-04-19,Oncology,Commercial,Topeka,Cardiac,5,6281.03,4083.65,0,91
+P000661,V0000661,2025-07-07,2025-07-08,General Medicine,Medicaid,Kansas City,Injury,1,11685.15,7144.1,0,90
+P000662,V0000662,2025-03-04,2025-03-07,Cardiology,Medicaid,Topeka,General Illness,3,7988.74,5835.4,0,87
+P000663,V0000663,2025-09-08,2025-09-10,Emergency,Medicaid,Kansas City,Injury,2,5540.8,4232.6,0,88
+P000664,V0000664,2025-10-09,2025-10-13,Orthopedics,Commercial,Kansas City,General Illness,4,8136.85,4656.39,0,80
+P000665,V0000665,2025-05-05,2025-05-08,Orthopedics,Medicaid,Overland Park,General Illness,3,10438.68,7157.73,0,85
+P000666,V0000666,2025-08-17,2025-08-19,Emergency,Self Pay,Kansas City,Respiratory,2,5561.14,4672.89,0,78
+P000667,V0000667,2025-09-07,2025-09-12,Emergency,Commercial,Topeka,Cardiac,5,11590.1,8448.82,0,79
+P000668,V0000668,2025-03-18,2025-03-20,Oncology,Medicaid,Wichita,Cardiac,2,7763.27,4809.86,0,82
+P000669,V0000669,2025-10-29,2025-10-31,Orthopedics,Medicaid,Wichita,Respiratory,2,7780.95,6001.63,0,72
+P000670,V0000670,2025-01-13,2025-01-18,Orthopedics,Medicare,Wichita,Cancer Care,5,6313.56,4473.31,0,87
+P000671,V0000671,2025-09-05,2025-09-09,Emergency,Commercial,Kansas City,Cardiac,4,8564.61,5928.92,1,78
+P000672,V0000672,2025-11-14,2025-11-15,General Medicine,Self Pay,Wichita,Cardiac,1,8303.02,7356.36,0,80
+P000673,V0000673,2025-12-21,2025-12-22,Neurology,Self Pay,Overland Park,Cancer Care,1,10715.2,9132.93,0,95
+P000674,V0000674,2025-09-22,2025-09-27,Emergency,Medicaid,Topeka,Cancer Care,5,10887.93,9134.07,0,73
+P000675,V0000675,2025-04-21,2025-04-25,Orthopedics,Medicare,Kansas City,Cardiac,4,8747.71,5732.05,0,93
+P000676,V0000676,2025-03-28,2025-03-29,Orthopedics,Self Pay,Topeka,Cancer Care,1,8049.9,6843.48,0,87
+P000677,V0000677,2025-08-28,2025-08-31,Neurology,Medicaid,Topeka,Respiratory,3,6492.72,4454.35,1,67
+P000678,V0000678,2025-06-21,2025-07-01,Oncology,Self Pay,Topeka,Cardiac,10,6591.33,4357.83,0,100
+P000679,V0000679,2025-01-11,2025-01-15,Cardiology,Self Pay,Kansas City,General Illness,4,7562.64,6167.53,0,78
+P000680,V0000680,2025-03-16,2025-03-18,General Medicine,Medicare,Topeka,Neurological,2,7735.34,6397.26,0,76
+P000681,V0000681,2025-05-20,2025-05-22,Emergency,Medicaid,Topeka,Cancer Care,2,5590.45,3998.09,1,85
+P000682,V0000682,2025-10-21,2025-10-22,Oncology,Medicare,Kansas City,Cancer Care,1,11542.85,6918.12,0,80
+P000683,V0000683,2025-02-18,2025-02-28,Cardiology,Self Pay,Kansas City,Injury,10,8855.32,5745.49,0,74
+P000684,V0000684,2025-05-25,2025-05-26,Cardiology,Medicare,Kansas City,Injury,1,6472.78,3929.05,0,91
+P000685,V0000685,2025-06-24,2025-06-30,General Medicine,Medicaid,Overland Park,Injury,6,4786.93,3475.6,0,74
+P000686,V0000686,2025-10-09,2025-10-13,General Medicine,Self Pay,Topeka,Respiratory,4,7721.09,4696.43,0,87
+P000687,V0000687,2025-12-27,2026-01-10,Orthopedics,Medicaid,Wichita,Cancer Care,14,8855.72,5553.91,0,79
+P000688,V0000688,2025-07-08,2025-07-20,Cardiology,Medicare,Topeka,Cardiac,12,8138.89,7087.76,0,100
+P000689,V0000689,2025-03-11,2025-03-17,Cardiology,Commercial,Wichita,Neurological,6,8850.88,6073.86,0,66
+P000690,V0000690,2025-08-17,2025-08-22,Neurology,Medicaid,Overland Park,Cancer Care,5,7028.42,6007.59,0,78
+P000691,V0000691,2025-02-03,2025-02-06,Cardiology,Medicaid,Topeka,Injury,3,6117.82,4718.03,0,69
+P000692,V0000692,2025-10-20,2025-10-23,Oncology,Medicaid,Kansas City,Cardiac,3,5864.59,5006.76,0,73
+P000693,V0000693,2025-10-26,2025-10-30,Emergency,Medicare,Topeka,Cancer Care,4,5762.45,3202.47,0,89
+P000694,V0000694,2025-06-30,2025-07-07,Neurology,Medicaid,Wichita,General Illness,7,8970.54,6534.4,0,78
+P000695,V0000695,2025-02-04,2025-02-06,Neurology,Medicaid,Overland Park,Injury,2,10751.65,6300.16,0,86
+P000696,V0000696,2025-05-12,2025-05-19,Oncology,Commercial,Overland Park,General Illness,7,10632.16,8999.58,0,70
+P000697,V0000697,2025-05-18,2025-05-22,Cardiology,Commercial,Overland Park,Respiratory,4,10637.63,7523.89,0,80
+P000698,V0000698,2025-07-24,2025-07-25,Neurology,Medicare,Topeka,Cancer Care,1,3125.06,1988.83,0,82
+P000699,V0000699,2025-11-28,2025-12-01,Emergency,Medicare,Overland Park,General Illness,3,5439.58,3329.69,0,100
+P000700,V0000700,2025-01-30,2025-02-03,Cardiology,Commercial,Kansas City,Respiratory,4,8221.3,4573.64,0,80
+P000701,V0000701,2025-10-22,2025-10-27,Orthopedics,Medicare,Kansas City,Cardiac,5,9460.37,7203.9,0,67
+P000702,V0000702,2025-05-19,2025-05-22,Oncology,Commercial,Topeka,Respiratory,3,12490.89,10187.98,0,69
+P000703,V0000703,2025-04-19,2025-04-22,Orthopedics,Medicaid,Kansas City,General Illness,3,10298.48,8758.19,0,88
+P000704,V0000704,2025-09-06,2025-09-13,Neurology,Medicaid,Overland Park,Respiratory,7,7806.99,6202.16,0,85
+P000705,V0000705,2025-08-01,2025-08-02,Emergency,Commercial,Topeka,Neurological,1,6276.02,3728.89,0,82
+P000706,V0000706,2025-11-03,2025-11-06,Neurology,Medicaid,Wichita,Respiratory,3,4416.94,3085.01,0,79
+P000707,V0000707,2025-01-14,2025-01-15,Orthopedics,Medicaid,Kansas City,Neurological,1,5810.22,3218.86,0,95
+P000708,V0000708,2025-11-11,2025-11-13,General Medicine,Medicaid,Overland Park,Respiratory,2,10984.8,8140.64,0,76
+P000709,V0000709,2025-01-10,2025-01-12,Cardiology,Medicare,Overland Park,Cancer Care,2,9337.26,6469.36,0,75
+P000710,V0000710,2025-02-16,2025-02-18,Orthopedics,Medicaid,Wichita,Injury,2,5182.16,4279.46,0,77
+P000711,V0000711,2025-10-03,2025-10-09,General Medicine,Medicare,Topeka,Cardiac,6,11004.65,8736.41,0,83
+P000712,V0000712,2025-11-13,2025-11-16,Orthopedics,Self Pay,Kansas City,General Illness,3,2966.51,1749.32,0,77
+P000713,V0000713,2025-06-08,2025-06-14,General Medicine,Self Pay,Topeka,Injury,6,9473.17,6934.64,0,79
+P000714,V0000714,2025-09-25,2025-10-02,Oncology,Medicaid,Overland Park,Injury,7,5957.76,5204.31,1,74
+P000715,V0000715,2025-01-05,2025-01-06,Oncology,Self Pay,Kansas City,General Illness,1,4039.87,2405.37,0,78
+P000716,V0000716,2025-07-05,2025-07-06,Cardiology,Medicare,Wichita,Respiratory,1,8727.49,6841.94,0,70
+P000717,V0000717,2025-01-15,2025-01-21,Oncology,Medicare,Kansas City,Respiratory,6,8476.7,6044.13,0,92
+P000718,V0000718,2025-10-06,2025-10-10,Oncology,Medicare,Overland Park,Injury,4,900.0,715.47,0,97
+P000719,V0000719,2025-11-07,2025-11-08,Orthopedics,Medicare,Overland Park,General Illness,1,7766.45,6753.58,0,78
+P000720,V0000720,2025-03-24,2025-03-28,Oncology,Commercial,Topeka,General Illness,4,9959.08,6238.16,0,76
+P000721,V0000721,2025-05-05,2025-05-09,Neurology,Self Pay,Overland Park,General Illness,4,12732.9,9268.01,0,86
+P000722,V0000722,2025-06-26,2025-06-27,Neurology,Self Pay,Overland Park,Injury,1,7215.47,6106.97,0,85
+P000723,V0000723,2025-01-14,2025-01-16,Emergency,Commercial,Kansas City,General Illness,2,9269.47,7416.15,0,77
+P000724,V0000724,2025-07-25,2025-07-26,General Medicine,Medicaid,Kansas City,Cardiac,1,10982.8,7586.55,0,82
+P000725,V0000725,2025-10-16,2025-10-22,Neurology,Self Pay,Wichita,General Illness,6,10047.67,7585.27,0,86
+P000726,V0000726,2025-11-18,2025-11-26,Cardiology,Commercial,Topeka,Respiratory,8,10646.11,7814.49,0,76
+P000727,V0000727,2025-05-15,2025-05-23,General Medicine,Self Pay,Overland Park,Cardiac,8,7561.0,4849.33,0,77
+P000728,V0000728,2025-07-01,2025-07-03,Cardiology,Medicaid,Wichita,General Illness,2,7015.08,4934.64,0,78
+P000729,V0000729,2025-05-23,2025-05-24,Orthopedics,Self Pay,Overland Park,Cancer Care,1,11457.69,9491.63,1,85
+P000730,V0000730,2025-03-22,2025-03-24,Neurology,Medicaid,Overland Park,Injury,2,6236.29,5080.87,0,70
+P000731,V0000731,2025-05-25,2025-05-29,Emergency,Medicaid,Kansas City,Neurological,4,6876.36,6032.71,0,80
+P000732,V0000732,2025-05-08,2025-05-09,Cardiology,Medicaid,Wichita,Cardiac,1,7288.2,5169.95,0,82
+P000733,V0000733,2025-10-24,2025-10-27,Emergency,Medicare,Topeka,Respiratory,3,7414.32,5980.23,0,80
+P000734,V0000734,2025-08-13,2025-08-15,Cardiology,Self Pay,Overland Park,Injury,2,3257.0,2543.19,0,83
+P000735,V0000735,2025-12-17,2025-12-22,Emergency,Commercial,Overland Park,Respiratory,5,7117.34,5120.89,0,94
+P000736,V0000736,2025-03-10,2025-03-17,Orthopedics,Medicare,Topeka,Respiratory,7,9206.29,7028.73,0,74
+P000737,V0000737,2025-03-28,2025-03-30,Neurology,Self Pay,Kansas City,Neurological,2,8604.87,6509.52,0,77
+P000738,V0000738,2025-06-23,2025-06-28,General Medicine,Self Pay,Topeka,Respiratory,5,5511.93,3992.22,0,81
+P000739,V0000739,2025-10-27,2025-10-29,Cardiology,Medicare,Kansas City,Respiratory,2,6002.56,5233.39,0,90
+P000740,V0000740,2025-03-11,2025-03-15,Oncology,Medicare,Wichita,General Illness,4,8496.05,6173.61,0,95
+P000741,V0000741,2025-02-23,2025-02-28,General Medicine,Commercial,Kansas City,Injury,5,8489.89,5097.42,0,83
+P000742,V0000742,2025-02-03,2025-02-05,Emergency,Commercial,Wichita,Cardiac,2,5537.7,3856.17,0,86
+P000743,V0000743,2025-09-27,2025-10-01,Neurology,Commercial,Overland Park,Cardiac,4,9640.09,5594.16,0,69
+P000744,V0000744,2025-12-17,2025-12-18,Oncology,Medicare,Kansas City,Cancer Care,1,7923.28,6924.24,0,88
+P000745,V0000745,2025-07-01,2025-07-06,Neurology,Commercial,Topeka,Cardiac,5,14319.27,12499.15,0,92
+P000746,V0000746,2025-04-25,2025-05-01,General Medicine,Commercial,Topeka,General Illness,6,11035.52,8630.54,0,84
+P000747,V0000747,2025-04-01,2025-04-07,Emergency,Medicaid,Topeka,Respiratory,6,9946.01,5538.07,0,74
+P000748,V0000748,2025-01-23,2025-01-25,Cardiology,Commercial,Wichita,Cancer Care,2,13082.99,9412.2,0,98
+P000749,V0000749,2025-07-05,2025-07-06,Orthopedics,Commercial,Topeka,General Illness,1,7784.52,5732.86,0,86
+P000750,V0000750,2025-01-22,2025-01-23,General Medicine,Self Pay,Topeka,Cancer Care,1,7877.07,6552.37,0,82
+P000751,V0000751,2025-06-19,2025-06-20,General Medicine,Self Pay,Topeka,Neurological,1,8144.39,5957.07,0,73
+P000752,V0000752,2025-08-05,2025-08-08,Orthopedics,Self Pay,Wichita,Cardiac,3,8945.56,7282.9,0,83
+P000753,V0000753,2025-07-18,2025-07-20,Neurology,Self Pay,Overland Park,General Illness,2,8969.39,6376.08,0,79
+P000754,V0000754,2025-01-03,2025-01-06,Cardiology,Medicaid,Wichita,Cardiac,3,10288.25,7219.45,0,85
+P000755,V0000755,2025-04-12,2025-04-16,General Medicine,Commercial,Kansas City,Cancer Care,4,10089.71,6281.16,0,81
+P000756,V0000756,2025-01-18,2025-01-24,General Medicine,Commercial,Wichita,General Illness,6,7757.41,5745.49,0,78
+P000757,V0000757,2025-10-13,2025-10-14,Orthopedics,Self Pay,Topeka,Neurological,1,6880.55,5690.04,1,95
+P000758,V0000758,2025-10-23,2025-10-27,Emergency,Self Pay,Wichita,Cancer Care,4,6651.24,4523.79,0,91
+P000759,V0000759,2025-06-25,2025-06-29,Oncology,Self Pay,Overland Park,General Illness,4,10747.98,7510.83,0,87
+P000760,V0000760,2025-07-13,2025-07-20,Orthopedics,Commercial,Wichita,Cancer Care,7,4789.91,4049.85,0,77
+P000761,V0000761,2025-05-17,2025-05-23,Oncology,Medicaid,Kansas City,General Illness,6,12166.9,9464.83,0,78
+P000762,V0000762,2025-10-06,2025-10-07,General Medicine,Medicare,Topeka,Injury,1,7632.0,6514.56,0,82
+P000763,V0000763,2025-08-31,2025-09-05,General Medicine,Medicaid,Wichita,Cancer Care,5,7956.58,6757.4,0,79
+P000764,V0000764,2025-04-24,2025-04-28,Cardiology,Commercial,Topeka,Cancer Care,4,12277.56,9997.98,0,84
+P000765,V0000765,2025-04-15,2025-04-18,Oncology,Medicare,Topeka,Cardiac,3,7102.65,4664.6,0,69
+P000766,V0000766,2025-12-11,2025-12-20,Cardiology,Medicare,Wichita,Cardiac,9,10814.54,9228.85,0,75
+P000767,V0000767,2025-11-24,2025-11-25,General Medicine,Commercial,Topeka,Neurological,1,10213.67,6257.47,0,72
+P000768,V0000768,2025-07-05,2025-07-14,Neurology,Commercial,Wichita,Cardiac,9,8952.58,7780.86,0,72
+P000769,V0000769,2025-12-26,2026-01-01,Orthopedics,Self Pay,Kansas City,Injury,6,2159.33,1553.1,0,81
+P000770,V0000770,2025-07-02,2025-07-03,General Medicine,Medicaid,Wichita,General Illness,1,6318.78,5043.36,0,77
+P000771,V0000771,2025-02-15,2025-02-17,Orthopedics,Self Pay,Topeka,Neurological,2,8350.78,5482.22,0,80
+P000772,V0000772,2025-12-22,2025-12-29,Emergency,Self Pay,Wichita,General Illness,7,10065.08,7829.66,0,69
+P000773,V0000773,2025-03-31,2025-04-01,Oncology,Medicare,Kansas City,General Illness,1,6342.68,3489.14,0,70
+P000774,V0000774,2025-03-08,2025-03-09,Orthopedics,Self Pay,Overland Park,Cancer Care,1,9044.41,6327.31,0,72
+P000775,V0000775,2025-07-09,2025-07-13,Oncology,Medicaid,Wichita,Injury,4,9897.48,6971.85,1,82
+P000776,V0000776,2025-01-10,2025-01-11,Oncology,Medicare,Kansas City,Cancer Care,1,12040.49,7870.73,0,94
+P000777,V0000777,2025-05-13,2025-05-15,Emergency,Medicare,Topeka,General Illness,2,12181.35,10168.42,0,84
+P000778,V0000778,2025-10-06,2025-10-07,Orthopedics,Medicaid,Topeka,Cardiac,1,12168.83,8903.15,0,86
+P000779,V0000779,2025-05-16,2025-05-20,Neurology,Commercial,Wichita,Respiratory,4,7119.79,4793.99,0,83
+P000780,V0000780,2025-04-14,2025-04-17,Cardiology,Self Pay,Topeka,Cancer Care,3,7309.57,6495.74,0,99
+P000781,V0000781,2025-07-10,2025-07-16,Emergency,Self Pay,Wichita,Injury,6,9453.59,5303.79,0,58
+P000782,V0000782,2025-01-22,2025-01-24,General Medicine,Medicaid,Wichita,Neurological,2,8481.71,7499.68,0,77
+P000783,V0000783,2025-11-28,2025-11-29,Oncology,Medicaid,Topeka,Cardiac,1,6759.14,5824.73,0,86
+P000784,V0000784,2025-07-17,2025-07-23,Oncology,Medicare,Overland Park,General Illness,6,2276.73,1541.08,0,86
+P000785,V0000785,2025-10-25,2025-10-27,Orthopedics,Commercial,Overland Park,Injury,2,10957.89,9474.05,0,86
+P000786,V0000786,2025-02-06,2025-02-08,Emergency,Self Pay,Wichita,Neurological,2,9649.28,6619.95,0,74
+P000787,V0000787,2025-09-27,2025-10-01,Neurology,Self Pay,Kansas City,Respiratory,4,1825.19,1104.24,0,78
+P000788,V0000788,2025-10-31,2025-11-02,Oncology,Self Pay,Wichita,General Illness,2,7572.38,5466.05,0,87
+P000789,V0000789,2025-08-12,2025-08-15,Neurology,Self Pay,Overland Park,Respiratory,3,8167.7,5265.68,0,85
+P000790,V0000790,2025-08-14,2025-08-16,Neurology,Self Pay,Overland Park,Cancer Care,2,5502.0,4333.49,0,98
+P000791,V0000791,2025-01-05,2025-01-06,General Medicine,Medicare,Overland Park,Neurological,1,7108.35,5850.36,0,72
+P000792,V0000792,2025-10-05,2025-10-09,Emergency,Medicaid,Topeka,Neurological,4,7203.16,6057.87,0,90
+P000793,V0000793,2025-08-24,2025-08-26,Emergency,Commercial,Overland Park,Respiratory,2,6567.68,4045.14,1,85
+P000794,V0000794,2025-10-20,2025-10-24,Emergency,Commercial,Wichita,Respiratory,4,6249.81,5365.18,0,79
+P000795,V0000795,2025-04-21,2025-04-22,Oncology,Self Pay,Kansas City,General Illness,1,5902.5,3920.91,0,90
+P000796,V0000796,2025-04-13,2025-04-14,General Medicine,Medicaid,Wichita,Respiratory,1,7070.94,4963.73,0,78
+P000797,V0000797,2025-10-09,2025-10-12,General Medicine,Self Pay,Overland Park,Neurological,3,11786.87,9683.24,0,91
+P000798,V0000798,2025-01-26,2025-02-01,General Medicine,Medicare,Topeka,Injury,6,3809.42,2728.63,0,80
+P000799,V0000799,2025-04-08,2025-04-16,Oncology,Commercial,Overland Park,Cancer Care,8,14007.76,11017.46,0,91
+P000800,V0000800,2025-05-21,2025-05-22,Oncology,Medicaid,Kansas City,Injury,1,10255.0,7221.4,0,85
+P000801,V0000801,2025-07-16,2025-07-18,Orthopedics,Medicaid,Wichita,Cancer Care,2,15785.44,9443.16,0,94
+P000802,V0000802,2025-08-04,2025-08-06,General Medicine,Commercial,Topeka,Injury,2,7190.14,6135.83,0,78
+P000803,V0000803,2025-05-08,2025-05-09,Neurology,Self Pay,Topeka,Injury,1,3779.95,2472.18,0,85
+P000804,V0000804,2025-04-14,2025-04-21,Cardiology,Commercial,Overland Park,Cancer Care,7,9132.8,5978.42,0,90
+P000805,V0000805,2025-11-30,2025-12-03,Orthopedics,Self Pay,Wichita,General Illness,3,7955.52,5234.26,0,92
+P000806,V0000806,2025-10-26,2025-10-28,Cardiology,Medicaid,Topeka,Cardiac,2,4824.1,3586.63,0,59
+P000807,V0000807,2025-08-22,2025-08-24,General Medicine,Commercial,Topeka,Respiratory,2,7629.5,5938.24,1,84
+P000808,V0000808,2025-09-30,2025-10-06,Emergency,Self Pay,Topeka,Respiratory,6,13747.66,12038.32,0,92
+P000809,V0000809,2025-05-21,2025-05-26,Cardiology,Self Pay,Topeka,Cardiac,5,4951.92,4071.46,0,83
+P000810,V0000810,2025-12-30,2026-01-03,Cardiology,Self Pay,Wichita,General Illness,4,9652.5,8211.39,0,77
+P000811,V0000811,2025-08-16,2025-08-18,Cardiology,Medicare,Kansas City,Cardiac,2,6936.37,6071.19,0,73
+P000812,V0000812,2025-08-11,2025-08-13,General Medicine,Commercial,Kansas City,Cardiac,2,8276.84,6212.57,0,74
+P000813,V0000813,2025-02-06,2025-02-12,Oncology,Self Pay,Overland Park,Respiratory,6,6616.41,5739.93,0,85
+P000814,V0000814,2025-10-15,2025-10-21,General Medicine,Medicare,Wichita,Cardiac,6,2437.19,1529.99,0,80
+P000815,V0000815,2025-12-12,2025-12-21,General Medicine,Medicaid,Overland Park,Cancer Care,9,6385.46,5383.22,1,80
+P000816,V0000816,2025-03-23,2025-03-30,Cardiology,Medicare,Kansas City,Neurological,7,14712.58,8383.3,1,85
+P000817,V0000817,2025-02-18,2025-02-24,Cardiology,Commercial,Kansas City,Neurological,6,10108.99,6046.57,0,88
+P000818,V0000818,2025-04-25,2025-04-29,General Medicine,Medicaid,Wichita,General Illness,4,10663.47,9337.74,0,86
+P000819,V0000819,2025-08-06,2025-08-07,Cardiology,Commercial,Overland Park,Respiratory,1,8096.72,5459.05,0,79
+P000820,V0000820,2025-03-23,2025-03-25,Neurology,Medicaid,Overland Park,Cancer Care,2,4963.65,4148.97,0,90
+P000821,V0000821,2025-06-13,2025-06-20,General Medicine,Medicare,Topeka,Injury,7,10017.77,8922.83,0,79
+P000822,V0000822,2025-06-16,2025-06-22,Oncology,Medicare,Overland Park,General Illness,6,7757.05,5735.84,1,91
+P000823,V0000823,2025-04-29,2025-05-01,Neurology,Commercial,Topeka,Neurological,2,10606.56,7507.92,0,77
+P000824,V0000824,2025-03-21,2025-03-26,General Medicine,Medicaid,Overland Park,General Illness,5,1077.64,760.48,0,86
+P000825,V0000825,2025-10-07,2025-10-09,General Medicine,Commercial,Overland Park,Neurological,2,9822.69,8341.21,0,88
+P000826,V0000826,2025-03-18,2025-03-19,General Medicine,Medicare,Wichita,Injury,1,8168.19,6464.29,0,73
+P000827,V0000827,2025-12-14,2025-12-18,Neurology,Commercial,Kansas City,Injury,4,1820.17,1638.05,0,89
+P000828,V0000828,2025-03-04,2025-03-11,General Medicine,Medicare,Kansas City,Injury,7,11922.24,9336.93,0,81
+P000829,V0000829,2025-09-08,2025-09-10,Orthopedics,Commercial,Wichita,Respiratory,2,8634.05,5971.54,0,90
+P000830,V0000830,2025-04-13,2025-04-18,Neurology,Medicaid,Topeka,Cancer Care,5,5514.09,4412.16,0,93
+P000831,V0000831,2025-10-26,2025-10-28,Oncology,Commercial,Overland Park,Cardiac,2,16575.35,14501.18,0,73
+P000832,V0000832,2025-08-29,2025-09-01,Orthopedics,Medicare,Topeka,Respiratory,3,9255.62,5990.35,1,79
+P000833,V0000833,2025-10-25,2025-10-26,Oncology,Commercial,Kansas City,Injury,1,957.73,647.94,0,72
+P000834,V0000834,2025-04-10,2025-04-18,Cardiology,Medicaid,Kansas City,Cardiac,8,12582.46,7469.2,0,82
+P000835,V0000835,2025-06-20,2025-06-24,Orthopedics,Self Pay,Wichita,Cardiac,4,10108.36,7096.55,0,79
+P000836,V0000836,2025-06-18,2025-06-20,General Medicine,Medicaid,Overland Park,Respiratory,2,11667.82,7208.78,0,87
+P000837,V0000837,2025-06-02,2025-06-05,Emergency,Self Pay,Kansas City,General Illness,3,6176.78,4226.97,0,79
+P000838,V0000838,2025-10-10,2025-10-13,Emergency,Medicare,Wichita,Neurological,3,1767.82,1537.64,0,82
+P000839,V0000839,2025-01-19,2025-01-24,Emergency,Commercial,Kansas City,Neurological,5,9689.52,7289.5,0,72
+P000840,V0000840,2025-11-28,2025-11-29,General Medicine,Medicare,Wichita,Cancer Care,1,11369.22,7783.69,0,89
+P000841,V0000841,2025-06-30,2025-07-04,Emergency,Medicaid,Overland Park,Injury,4,8023.26,6347.98,0,78
+P000842,V0000842,2025-03-28,2025-04-03,General Medicine,Commercial,Topeka,Respiratory,6,12177.27,7432.02,0,98
+P000843,V0000843,2025-11-27,2025-11-28,Neurology,Medicaid,Overland Park,Injury,1,7827.94,5505.81,0,74
+P000844,V0000844,2025-02-18,2025-02-19,Emergency,Medicare,Kansas City,Cardiac,1,5764.5,3970.69,0,88
+P000845,V0000845,2025-09-12,2025-09-13,Orthopedics,Commercial,Topeka,Neurological,1,9179.66,7250.79,0,82
+P000846,V0000846,2025-05-06,2025-05-09,Cardiology,Commercial,Topeka,Injury,3,8768.88,7270.65,0,74
+P000847,V0000847,2025-04-12,2025-04-15,Orthopedics,Self Pay,Overland Park,Cardiac,3,9547.71,8127.08,1,78
+P000848,V0000848,2025-05-03,2025-05-08,General Medicine,Medicare,Kansas City,Respiratory,5,9713.25,7193.69,1,86
+P000849,V0000849,2025-02-24,2025-02-27,Emergency,Self Pay,Overland Park,General Illness,3,10876.84,7510.51,0,75
+P000850,V0000850,2025-04-28,2025-04-29,Emergency,Medicare,Overland Park,Injury,1,5050.03,3915.76,0,93
+P000851,V0000851,2025-01-16,2025-01-17,Neurology,Self Pay,Kansas City,Injury,1,6186.67,4107.77,0,92
+P000852,V0000852,2025-10-19,2025-10-27,Emergency,Commercial,Overland Park,Cardiac,8,8270.58,4743.16,0,85
+P000853,V0000853,2025-05-05,2025-05-10,Oncology,Commercial,Overland Park,Respiratory,5,9005.02,7645.02,0,79
+P000854,V0000854,2025-11-03,2025-11-18,Orthopedics,Commercial,Kansas City,Cardiac,15,8648.91,7529.77,0,76
+P000855,V0000855,2025-11-13,2025-11-16,General Medicine,Medicare,Topeka,Injury,3,5553.1,4714.31,0,100
+P000856,V0000856,2025-02-13,2025-02-15,Neurology,Medicare,Kansas City,Injury,2,7446.09,5617.53,0,65
+P000857,V0000857,2025-07-30,2025-08-04,Neurology,Commercial,Kansas City,Cardiac,5,9379.43,7371.86,0,73
+P000858,V0000858,2025-03-17,2025-03-18,General Medicine,Medicare,Overland Park,Injury,1,10653.05,7796.44,0,68
+P000859,V0000859,2025-03-13,2025-03-14,Cardiology,Medicare,Overland Park,General Illness,1,7443.9,4484.45,0,75
+P000860,V0000860,2025-06-19,2025-06-23,General Medicine,Commercial,Kansas City,Neurological,4,9644.07,6626.79,0,85
+P000861,V0000861,2025-01-20,2025-01-26,Neurology,Medicaid,Kansas City,Cancer Care,6,4864.81,3123.99,0,85
+P000862,V0000862,2025-11-22,2025-11-24,Emergency,Medicare,Kansas City,Injury,2,6049.16,3982.56,1,83
+P000863,V0000863,2025-07-30,2025-08-04,Emergency,Medicaid,Overland Park,Neurological,5,8503.78,6596.72,0,89
+P000864,V0000864,2025-12-11,2025-12-23,General Medicine,Self Pay,Overland Park,Injury,12,9526.06,5488.37,0,79
+P000865,V0000865,2025-12-22,2025-12-29,Orthopedics,Commercial,Wichita,General Illness,7,10262.77,8502.8,0,63
+P000866,V0000866,2025-10-30,2025-11-02,Cardiology,Self Pay,Wichita,General Illness,3,10125.36,8926.9,0,84
+P000867,V0000867,2025-09-20,2025-09-22,Orthopedics,Commercial,Kansas City,Injury,2,7293.76,4476.47,0,73
+P000868,V0000868,2025-04-29,2025-05-01,Cardiology,Medicare,Wichita,Cancer Care,2,10063.07,5807.07,0,90
+P000869,V0000869,2025-05-02,2025-05-07,Neurology,Commercial,Wichita,General Illness,5,7732.9,5656.8,0,81
+P000870,V0000870,2025-07-22,2025-07-24,General Medicine,Medicaid,Wichita,Neurological,2,9398.86,6730.7,0,88
+P000871,V0000871,2025-02-14,2025-02-16,Cardiology,Medicaid,Wichita,Injury,2,9446.99,6955.84,0,90
+P000872,V0000872,2025-01-03,2025-01-07,Orthopedics,Self Pay,Kansas City,Respiratory,4,8032.05,6825.46,0,85
+P000873,V0000873,2025-09-01,2025-09-02,Neurology,Self Pay,Topeka,Neurological,1,9821.45,5730.97,0,79
+P000874,V0000874,2025-03-16,2025-03-18,Orthopedics,Medicare,Kansas City,Injury,2,8966.52,5439.61,0,84
+P000875,V0000875,2025-07-21,2025-07-25,Neurology,Commercial,Topeka,Injury,4,8645.72,6571.92,0,83
+P000876,V0000876,2025-02-15,2025-02-17,Orthopedics,Medicare,Wichita,Neurological,2,7780.73,4549.62,0,89
+P000877,V0000877,2025-12-05,2025-12-07,Oncology,Medicare,Kansas City,Cardiac,2,6941.94,6220.08,0,80
+P000878,V0000878,2025-12-16,2025-12-19,General Medicine,Commercial,Wichita,Cardiac,3,9482.65,7003.95,0,66
+P000879,V0000879,2025-07-19,2025-07-25,Orthopedics,Medicaid,Overland Park,Injury,6,12562.61,7431.84,0,91
+P000880,V0000880,2025-03-27,2025-03-28,Cardiology,Medicaid,Wichita,Injury,1,11466.56,9643.09,0,88
+P000881,V0000881,2025-09-13,2025-09-16,Orthopedics,Medicare,Overland Park,Neurological,3,12183.62,8673.64,0,83
+P000882,V0000882,2025-09-27,2025-10-02,Emergency,Commercial,Overland Park,Respiratory,5,8528.22,5619.03,0,75
+P000883,V0000883,2025-05-06,2025-05-15,Neurology,Medicaid,Topeka,General Illness,9,8513.49,5568.49,0,57
+P000884,V0000884,2025-02-21,2025-02-27,Oncology,Self Pay,Overland Park,Injury,6,6051.14,5406.3,0,82
+P000885,V0000885,2025-12-08,2025-12-15,Neurology,Commercial,Topeka,Neurological,7,4801.6,3860.76,0,80
+P000886,V0000886,2025-05-17,2025-05-25,Orthopedics,Medicaid,Topeka,General Illness,8,7597.26,4624.14,0,79
+P000887,V0000887,2025-12-30,2026-01-10,General Medicine,Self Pay,Kansas City,General Illness,11,900.0,672.82,0,82
+P000888,V0000888,2025-09-13,2025-09-20,Neurology,Medicaid,Kansas City,Respiratory,7,9352.03,6661.91,0,77
+P000889,V0000889,2025-12-16,2025-12-18,Emergency,Self Pay,Wichita,Injury,2,5397.89,4328.14,0,74
+P000890,V0000890,2025-09-20,2025-09-21,Cardiology,Self Pay,Kansas City,Injury,1,5229.53,3019.96,0,82
+P000891,V0000891,2025-09-05,2025-09-06,Cardiology,Commercial,Topeka,Cardiac,1,10198.08,7501.05,0,85
+P000892,V0000892,2025-04-07,2025-04-08,Oncology,Commercial,Wichita,Cardiac,1,9649.24,8624.77,0,76
+P000893,V0000893,2025-10-29,2025-11-06,General Medicine,Medicaid,Overland Park,Injury,8,10267.87,7459.58,0,80
+P000894,V0000894,2025-10-06,2025-10-07,Emergency,Self Pay,Wichita,General Illness,1,12521.99,8321.1,0,54
+P000895,V0000895,2025-02-13,2025-02-14,General Medicine,Self Pay,Wichita,General Illness,1,8821.97,5598.55,0,84
+P000896,V0000896,2025-07-04,2025-07-07,General Medicine,Medicaid,Topeka,Cardiac,3,8038.16,6027.4,0,80
+P000897,V0000897,2025-10-22,2025-10-27,Neurology,Commercial,Topeka,Cardiac,5,7149.53,4418.29,0,82
+P000898,V0000898,2025-04-13,2025-04-15,Oncology,Commercial,Overland Park,Injury,2,6322.7,3922.15,0,87
+P000899,V0000899,2025-09-24,2025-09-25,Cardiology,Medicaid,Kansas City,Cancer Care,1,9042.07,7082.2,0,81
+P000900,V0000900,2025-06-02,2025-06-04,Neurology,Medicaid,Overland Park,Injury,2,7863.36,4376.57,0,74
+P000901,V0000901,2025-06-08,2025-06-14,Neurology,Medicare,Topeka,Neurological,6,6309.76,5516.05,0,83
+P000902,V0000902,2025-07-26,2025-08-01,Emergency,Medicaid,Topeka,Neurological,6,12036.22,10301.39,0,86
+P000903,V0000903,2025-06-13,2025-06-15,Neurology,Self Pay,Topeka,Respiratory,2,11410.65,7299.22,0,79
+P000904,V0000904,2025-04-15,2025-04-20,Oncology,Self Pay,Wichita,General Illness,5,5735.72,4011.11,1,74
+P000905,V0000905,2025-03-23,2025-03-27,Orthopedics,Commercial,Overland Park,Injury,4,10962.05,8196.76,1,86
+P000906,V0000906,2025-10-02,2025-10-03,Neurology,Self Pay,Kansas City,Injury,1,2277.62,1506.94,0,83
+P000907,V0000907,2025-07-20,2025-07-24,Orthopedics,Self Pay,Topeka,General Illness,4,8138.96,4961.64,0,82
+P000908,V0000908,2025-03-04,2025-03-05,Orthopedics,Self Pay,Kansas City,Respiratory,1,9293.02,6997.02,1,85
+P000909,V0000909,2025-09-30,2025-10-03,General Medicine,Medicaid,Topeka,Cancer Care,3,9388.86,7263.35,0,90
+P000910,V0000910,2025-07-04,2025-07-07,Orthopedics,Medicare,Kansas City,Cancer Care,3,5494.63,4175.57,0,91
+P000911,V0000911,2025-02-19,2025-02-22,Oncology,Self Pay,Kansas City,Injury,3,11548.2,9935.34,1,58
+P000912,V0000912,2025-03-26,2025-03-30,General Medicine,Medicare,Kansas City,Neurological,4,3789.51,2817.34,0,86
+P000913,V0000913,2025-07-21,2025-07-29,General Medicine,Medicaid,Wichita,Neurological,8,8951.94,6101.52,0,78
+P000914,V0000914,2025-09-13,2025-09-15,Orthopedics,Medicaid,Overland Park,General Illness,2,8091.86,5992.57,0,69
+P000915,V0000915,2025-03-15,2025-03-18,Oncology,Self Pay,Topeka,Cardiac,3,4304.83,3624.46,0,80
+P000916,V0000916,2025-04-20,2025-04-25,Orthopedics,Commercial,Wichita,Respiratory,5,4370.25,3589.51,0,78
+P000917,V0000917,2025-09-15,2025-09-16,Emergency,Medicare,Wichita,Neurological,1,15944.8,11525.34,0,92
+P000918,V0000918,2025-04-20,2025-04-27,Oncology,Medicaid,Overland Park,Cardiac,7,10471.61,9093.76,0,68
+P000919,V0000919,2025-04-24,2025-04-25,General Medicine,Medicare,Kansas City,Injury,1,8313.07,5847.78,0,87
+P000920,V0000920,2025-01-18,2025-01-23,General Medicine,Self Pay,Topeka,Cardiac,5,6616.0,4575.43,0,100
+P000921,V0000921,2025-11-28,2025-12-08,General Medicine,Self Pay,Topeka,General Illness,10,6708.0,4359.59,0,92
+P000922,V0000922,2025-02-04,2025-02-05,Oncology,Medicaid,Overland Park,Cardiac,1,7580.23,4428.47,0,85
+P000923,V0000923,2025-06-08,2025-06-15,Emergency,Medicaid,Kansas City,Injury,7,5902.86,3685.57,0,64
+P000924,V0000924,2025-01-12,2025-01-16,General Medicine,Commercial,Kansas City,Injury,4,8065.03,4456.9,0,89
+P000925,V0000925,2025-04-22,2025-04-26,Emergency,Self Pay,Overland Park,Neurological,4,10410.52,7044.38,0,91
+P000926,V0000926,2025-05-21,2025-06-01,Oncology,Commercial,Wichita,Cancer Care,11,9614.42,7294.64,0,80
+P000927,V0000927,2025-10-12,2025-10-13,Oncology,Commercial,Kansas City,Cancer Care,1,12430.59,10918.5,0,85
+P000928,V0000928,2025-08-28,2025-09-03,Emergency,Self Pay,Overland Park,Injury,6,5896.44,3914.99,0,77
+P000929,V0000929,2025-11-19,2025-11-23,Orthopedics,Medicaid,Overland Park,Cardiac,4,8213.05,5962.41,0,87
+P000930,V0000930,2025-10-12,2025-10-14,Cardiology,Medicaid,Kansas City,Cardiac,2,11586.91,9546.18,0,64
+P000931,V0000931,2025-03-30,2025-04-04,Emergency,Medicaid,Wichita,Injury,5,14383.38,9014.42,1,84
+P000932,V0000932,2025-02-02,2025-02-13,General Medicine,Medicaid,Kansas City,Cancer Care,11,7723.64,5040.36,1,76
+P000933,V0000933,2025-02-27,2025-02-28,Neurology,Self Pay,Wichita,Cardiac,1,8506.68,7380.1,0,92
+P000934,V0000934,2025-12-08,2025-12-12,Emergency,Medicaid,Topeka,General Illness,4,9701.89,5476.4,0,85
+P000935,V0000935,2025-05-09,2025-05-10,Emergency,Self Pay,Overland Park,Neurological,1,9258.13,5553.83,1,77
+P000936,V0000936,2025-08-21,2025-08-23,General Medicine,Self Pay,Overland Park,Injury,2,7877.19,4418.79,0,71
+P000937,V0000937,2025-11-12,2025-11-20,Cardiology,Commercial,Wichita,Cardiac,8,4768.38,3072.31,0,70
+P000938,V0000938,2025-05-25,2025-05-28,Cardiology,Commercial,Kansas City,Neurological,3,5092.75,3625.65,0,75
+P000939,V0000939,2025-04-12,2025-04-14,General Medicine,Medicare,Topeka,Cardiac,2,14959.59,10045.17,0,73
+P000940,V0000940,2025-10-14,2025-10-23,General Medicine,Medicaid,Kansas City,General Illness,9,8870.44,6769.22,1,91
+P000941,V0000941,2025-11-10,2025-11-24,General Medicine,Commercial,Kansas City,Injury,14,10570.99,8725.8,0,84
+P000942,V0000942,2025-04-16,2025-04-21,Neurology,Commercial,Topeka,Cancer Care,5,9112.25,6080.61,0,82
+P000943,V0000943,2025-07-01,2025-07-02,General Medicine,Medicare,Topeka,Injury,1,9388.5,8326.34,0,83
+P000944,V0000944,2025-06-06,2025-06-10,Emergency,Commercial,Overland Park,General Illness,4,10837.69,6178.87,0,89
+P000945,V0000945,2025-07-01,2025-07-03,Neurology,Commercial,Wichita,Respiratory,2,13784.07,8212.21,0,92
+P000946,V0000946,2025-06-25,2025-06-28,Emergency,Medicare,Topeka,Neurological,3,12085.56,8892.4,0,62
+P000947,V0000947,2025-09-06,2025-09-07,Emergency,Medicaid,Topeka,Neurological,1,6534.96,5589.65,0,82
+P000948,V0000948,2025-03-07,2025-03-08,Emergency,Medicaid,Wichita,Cardiac,1,8551.71,5514.52,0,68
+P000949,V0000949,2025-07-01,2025-07-08,Orthopedics,Commercial,Overland Park,General Illness,7,6218.04,3946.94,0,77
+P000950,V0000950,2025-05-23,2025-05-25,Oncology,Self Pay,Wichita,Cardiac,2,3638.42,3057.5,0,83
+P000951,V0000951,2025-08-12,2025-08-13,Cardiology,Medicare,Kansas City,Respiratory,1,7165.56,6309.78,0,97
+P000952,V0000952,2025-04-20,2025-04-25,General Medicine,Self Pay,Kansas City,Respiratory,5,5965.76,3388.46,0,81
+P000953,V0000953,2025-02-14,2025-02-20,Neurology,Commercial,Overland Park,Cancer Care,6,6868.5,5774.99,1,77
+P000954,V0000954,2025-10-01,2025-10-09,Emergency,Medicaid,Topeka,Cancer Care,8,5113.93,4443.04,0,75
+P000955,V0000955,2025-10-14,2025-10-16,Neurology,Self Pay,Overland Park,Respiratory,2,9642.27,8437.65,1,79
+P000956,V0000956,2025-05-05,2025-05-08,Cardiology,Medicaid,Wichita,Respiratory,3,7901.23,5996.25,0,89
+P000957,V0000957,2025-02-20,2025-02-23,Oncology,Medicare,Overland Park,Neurological,3,7506.25,5154.08,0,82
+P000958,V0000958,2025-08-22,2025-08-31,Oncology,Self Pay,Kansas City,Cancer Care,9,6581.71,4897.63,0,58
+P000959,V0000959,2025-01-28,2025-01-30,Neurology,Medicare,Wichita,General Illness,2,9404.25,5803.0,0,74
+P000960,V0000960,2025-12-11,2025-12-15,General Medicine,Medicare,Wichita,General Illness,4,5750.79,4630.79,0,98
+P000961,V0000961,2025-08-30,2025-09-05,Oncology,Medicare,Kansas City,Neurological,6,6754.16,5422.11,0,94
+P000962,V0000962,2025-11-03,2025-11-05,Neurology,Commercial,Overland Park,Cardiac,2,7225.58,3974.97,0,82
+P000963,V0000963,2025-01-03,2025-01-04,Neurology,Medicare,Kansas City,Cardiac,1,8892.93,5095.47,0,88
+P000964,V0000964,2025-02-18,2025-02-19,Cardiology,Commercial,Kansas City,Neurological,1,6486.49,4381.6,0,76
+P000965,V0000965,2025-01-25,2025-01-30,Neurology,Medicare,Overland Park,General Illness,5,10403.11,7212.7,1,67
+P000966,V0000966,2025-01-23,2025-01-27,Oncology,Self Pay,Topeka,Respiratory,4,7792.71,4412.9,1,88
+P000967,V0000967,2025-03-20,2025-03-21,Neurology,Commercial,Wichita,Respiratory,1,8128.87,6711.66,0,88
+P000968,V0000968,2025-12-30,2026-01-04,Emergency,Medicare,Overland Park,Cancer Care,5,4924.93,3837.37,0,80
+P000969,V0000969,2025-03-25,2025-03-27,Oncology,Medicaid,Kansas City,Cancer Care,2,10944.78,6045.46,0,76
+P000970,V0000970,2025-07-15,2025-07-16,Emergency,Commercial,Kansas City,Cancer Care,1,4521.69,4034.52,0,87
+P000971,V0000971,2025-11-28,2025-12-01,Emergency,Commercial,Kansas City,General Illness,3,11254.19,7545.65,0,76
+P000972,V0000972,2025-10-07,2025-10-08,Oncology,Medicaid,Wichita,Neurological,1,4141.63,2707.36,0,87
+P000973,V0000973,2025-12-10,2025-12-13,Emergency,Medicare,Kansas City,Cardiac,3,6696.78,4528.68,0,78
+P000974,V0000974,2025-09-17,2025-09-22,Neurology,Medicare,Kansas City,General Illness,5,5835.29,3552.35,0,91
+P000975,V0000975,2025-11-29,2025-12-02,General Medicine,Medicare,Wichita,Respiratory,3,8835.02,7803.72,0,95
+P000976,V0000976,2025-11-10,2025-11-16,Emergency,Medicaid,Kansas City,Respiratory,6,8480.33,4806.84,1,74
+P000977,V0000977,2025-05-03,2025-05-04,Emergency,Commercial,Topeka,Injury,1,9426.2,6928.66,0,90
+P000978,V0000978,2025-06-04,2025-06-08,Orthopedics,Medicaid,Overland Park,Neurological,4,7406.4,5098.2,0,77
+P000979,V0000979,2025-11-07,2025-11-08,Oncology,Medicaid,Overland Park,Respiratory,1,7310.81,6452.91,1,80
+P000980,V0000980,2025-02-10,2025-02-11,Emergency,Commercial,Kansas City,General Illness,1,3656.47,2162.7,0,62
+P000981,V0000981,2025-12-21,2025-12-23,Oncology,Medicare,Wichita,Neurological,2,9458.47,5933.65,1,94
+P000982,V0000982,2025-07-28,2025-07-29,Oncology,Medicare,Kansas City,Respiratory,1,8808.37,4923.88,0,80
+P000983,V0000983,2025-01-31,2025-02-03,General Medicine,Commercial,Overland Park,Neurological,3,8763.92,5555.18,0,89
+P000984,V0000984,2025-01-29,2025-01-30,Cardiology,Medicaid,Wichita,Injury,1,12578.44,11103.45,0,86
+P000985,V0000985,2025-12-28,2026-01-04,Cardiology,Medicaid,Topeka,Injury,7,11184.14,8571.66,0,76
+P000986,V0000986,2025-01-15,2025-01-18,Orthopedics,Self Pay,Kansas City,Cardiac,3,4033.63,2640.87,0,94
+P000987,V0000987,2025-08-15,2025-08-18,Cardiology,Self Pay,Topeka,Injury,3,6856.65,4300.33,0,81
+P000988,V0000988,2025-05-08,2025-05-14,Emergency,Self Pay,Kansas City,Injury,6,14145.7,8058.2,0,74
+P000989,V0000989,2025-04-29,2025-05-04,Oncology,Medicaid,Topeka,Respiratory,5,9849.32,6287.29,0,96
+P000990,V0000990,2025-05-03,2025-05-08,Orthopedics,Commercial,Overland Park,Respiratory,5,8676.85,7783.54,0,81
+P000991,V0000991,2025-01-19,2025-01-20,Orthopedics,Self Pay,Topeka,Injury,1,7504.84,4429.32,0,86
+P000992,V0000992,2025-02-02,2025-02-04,Oncology,Commercial,Wichita,Cardiac,2,8236.05,7163.96,0,89
+P000993,V0000993,2025-04-19,2025-04-22,Oncology,Commercial,Overland Park,Neurological,3,5505.79,3429.48,0,83
+P000994,V0000994,2025-09-23,2025-09-24,General Medicine,Commercial,Overland Park,Cardiac,1,9629.74,8568.68,0,93
+P000995,V0000995,2025-05-28,2025-06-03,Emergency,Medicaid,Wichita,General Illness,6,5183.23,4088.51,0,80
+P000996,V0000996,2025-03-02,2025-03-03,Cardiology,Self Pay,Overland Park,General Illness,1,4582.56,2973.51,1,85
+P000997,V0000997,2025-05-26,2025-05-28,Neurology,Medicare,Topeka,Injury,2,6753.07,4719.79,0,91
+P000998,V0000998,2025-01-15,2025-01-20,Emergency,Medicare,Topeka,Cancer Care,5,7527.82,5106.99,0,79
+P000999,V0000999,2025-12-02,2025-12-03,General Medicine,Medicare,Kansas City,Cancer Care,1,11326.29,6873.71,0,97
+P001000,V0001000,2025-02-04,2025-02-05,General Medicine,Self Pay,Topeka,Respiratory,1,5782.75,4142.59,0,88
+P001001,V0001001,2025-02-02,2025-02-07,General Medicine,Commercial,Kansas City,Respiratory,5,10394.01,5793.67,0,89
+P001002,V0001002,2025-07-05,2025-07-12,Emergency,Medicare,Kansas City,General Illness,7,12543.56,7967.16,0,82
+P001003,V0001003,2025-09-10,2025-09-24,General Medicine,Medicaid,Wichita,Cardiac,14,11746.16,8401.01,0,71
+P001004,V0001004,2025-02-21,2025-02-25,Orthopedics,Medicaid,Wichita,Neurological,4,4048.74,2501.54,0,59
+P001005,V0001005,2025-12-23,2025-12-24,General Medicine,Medicare,Wichita,General Illness,1,6928.39,4694.84,0,86
+P001006,V0001006,2025-02-18,2025-02-23,Neurology,Medicaid,Topeka,Cardiac,5,7157.9,6169.17,1,81
+P001007,V0001007,2025-01-16,2025-01-17,Neurology,Medicare,Kansas City,Cardiac,1,10101.1,7358.89,0,79
+P001008,V0001008,2025-06-29,2025-07-02,General Medicine,Medicaid,Topeka,Cancer Care,3,6792.36,4016.75,0,86
+P001009,V0001009,2025-01-06,2025-01-10,Cardiology,Commercial,Kansas City,Cardiac,4,7032.95,5970.53,1,67
+P001010,V0001010,2025-12-04,2025-12-10,General Medicine,Medicaid,Topeka,Cardiac,6,6165.74,3564.66,0,85
+P001011,V0001011,2025-01-24,2025-01-29,Cardiology,Self Pay,Kansas City,Respiratory,5,8453.18,6651.9,0,89
+P001012,V0001012,2025-07-16,2025-07-18,Orthopedics,Commercial,Overland Park,Respiratory,2,11052.43,7593.24,0,67
+P001013,V0001013,2025-02-03,2025-02-09,Orthopedics,Commercial,Topeka,Cardiac,6,8560.02,5026.57,0,86
+P001014,V0001014,2025-07-01,2025-07-02,Orthopedics,Medicare,Overland Park,Injury,1,8155.39,6257.74,1,85
+P001015,V0001015,2025-05-09,2025-05-17,Orthopedics,Medicaid,Overland Park,Cancer Care,8,7101.51,5824.63,0,83
+P001016,V0001016,2025-12-06,2025-12-10,Emergency,Medicare,Overland Park,Injury,4,14158.69,9016.28,0,71
+P001017,V0001017,2025-07-14,2025-07-18,Emergency,Medicare,Overland Park,Cardiac,4,8381.28,6702.36,0,76
+P001018,V0001018,2025-07-16,2025-07-27,Orthopedics,Medicare,Wichita,Injury,11,7523.42,6398.84,0,87
+P001019,V0001019,2025-01-04,2025-01-12,Emergency,Commercial,Wichita,Injury,8,6959.8,3984.1,0,75
+P001020,V0001020,2025-05-01,2025-05-10,Orthopedics,Commercial,Wichita,Neurological,9,6793.57,4125.13,0,84
+P001021,V0001021,2025-09-07,2025-09-12,Emergency,Commercial,Wichita,Cancer Care,5,5440.65,4194.36,0,87
+P001022,V0001022,2025-12-31,2026-01-05,Neurology,Commercial,Wichita,Respiratory,5,7603.19,5000.74,0,81
+P001023,V0001023,2025-09-06,2025-09-08,Neurology,Medicare,Overland Park,Neurological,2,7552.9,4660.64,0,85
+P001024,V0001024,2025-08-14,2025-08-17,Emergency,Commercial,Overland Park,Respiratory,3,8872.27,5644.68,0,92
+P001025,V0001025,2025-05-17,2025-05-19,Orthopedics,Self Pay,Wichita,Cardiac,2,5553.16,3581.54,0,78
+P001026,V0001026,2025-06-23,2025-06-28,Oncology,Commercial,Kansas City,Cancer Care,5,7668.36,6098.43,0,86
+P001027,V0001027,2025-04-24,2025-04-30,Neurology,Medicare,Wichita,Respiratory,6,6523.69,5341.19,1,88
+P001028,V0001028,2025-01-31,2025-02-05,Neurology,Commercial,Overland Park,Cancer Care,5,8092.91,6048.54,0,74
+P001029,V0001029,2025-03-29,2025-04-05,Oncology,Medicaid,Overland Park,Respiratory,7,7535.53,4386.66,0,79
+P001030,V0001030,2025-02-12,2025-02-16,Neurology,Medicaid,Wichita,Neurological,4,11134.58,7116.23,0,84
+P001031,V0001031,2025-03-09,2025-03-10,Emergency,Self Pay,Topeka,Respiratory,1,8489.33,5241.98,0,93
+P001032,V0001032,2025-04-16,2025-04-17,Orthopedics,Medicaid,Kansas City,Respiratory,1,8744.77,7658.68,0,73
+P001033,V0001033,2025-12-27,2025-12-29,Neurology,Self Pay,Topeka,Cardiac,2,7611.96,4529.1,1,82
+P001034,V0001034,2025-09-18,2025-09-19,Emergency,Commercial,Wichita,General Illness,1,8963.21,7774.32,0,65
+P001035,V0001035,2025-01-17,2025-02-02,Oncology,Medicare,Wichita,General Illness,16,12057.13,7224.27,0,92
+P001036,V0001036,2025-11-06,2025-11-14,Cardiology,Medicaid,Overland Park,Neurological,8,10117.28,7638.35,0,82
+P001037,V0001037,2025-06-14,2025-06-18,General Medicine,Commercial,Topeka,General Illness,4,5520.54,4756.48,0,91
+P001038,V0001038,2025-11-30,2025-12-03,Cardiology,Medicare,Kansas City,Cancer Care,3,12505.1,7838.43,0,89
+P001039,V0001039,2025-08-23,2025-08-24,General Medicine,Commercial,Wichita,Cardiac,1,9707.79,7224.87,0,65
+P001040,V0001040,2025-01-19,2025-01-22,Orthopedics,Self Pay,Overland Park,Cardiac,3,13653.74,7979.8,1,77
+P001041,V0001041,2025-06-05,2025-06-09,General Medicine,Medicaid,Overland Park,Respiratory,4,8208.56,5917.71,0,84
+P001042,V0001042,2025-07-25,2025-07-26,Emergency,Medicare,Kansas City,Injury,1,12514.42,9420.98,1,79
+P001043,V0001043,2025-09-05,2025-09-10,Cardiology,Commercial,Wichita,Injury,5,8571.49,4946.01,0,89
+P001044,V0001044,2025-09-19,2025-09-20,General Medicine,Self Pay,Overland Park,Cancer Care,1,7767.94,4518.83,1,69
+P001045,V0001045,2025-04-21,2025-05-03,Cardiology,Self Pay,Overland Park,Injury,12,9521.65,6534.58,0,96
+P001046,V0001046,2025-08-22,2025-08-27,Orthopedics,Medicare,Topeka,Respiratory,5,13618.6,10032.16,0,72
+P001047,V0001047,2025-07-28,2025-07-30,Cardiology,Medicaid,Wichita,General Illness,2,2499.35,1702.12,1,62
+P001048,V0001048,2025-12-29,2026-01-04,Emergency,Medicaid,Overland Park,Cardiac,6,10513.43,6073.28,0,84
+P001049,V0001049,2025-01-01,2025-01-02,Cardiology,Medicaid,Wichita,Neurological,1,8997.97,6336.32,1,75
+P001050,V0001050,2025-10-15,2025-10-19,Oncology,Self Pay,Overland Park,Injury,4,3104.77,1883.81,1,88
+P001051,V0001051,2025-05-04,2025-05-18,Oncology,Commercial,Topeka,Neurological,14,8118.09,5557.08,0,85
+P001052,V0001052,2025-03-18,2025-03-20,Cardiology,Medicare,Topeka,Respiratory,2,8546.52,5910.48,0,79
+P001053,V0001053,2025-03-27,2025-04-03,Cardiology,Self Pay,Overland Park,Respiratory,7,6570.61,4966.73,0,78
+P001054,V0001054,2025-10-27,2025-11-01,Neurology,Self Pay,Topeka,Cancer Care,5,5966.38,4083.59,1,90
+P001055,V0001055,2025-12-05,2025-12-06,Cardiology,Medicare,Topeka,General Illness,1,8067.53,6478.08,0,82
+P001056,V0001056,2025-07-28,2025-07-29,Emergency,Commercial,Wichita,Respiratory,1,5696.19,5024.13,0,88
+P001057,V0001057,2025-01-09,2025-01-11,Orthopedics,Commercial,Topeka,Cardiac,2,14470.32,11538.21,0,66
+P001058,V0001058,2025-03-12,2025-03-14,Neurology,Commercial,Wichita,Injury,2,11210.51,6884.82,0,75
+P001059,V0001059,2025-12-06,2025-12-10,General Medicine,Commercial,Wichita,Cardiac,4,9993.33,8207.96,0,94
+P001060,V0001060,2025-09-13,2025-09-20,General Medicine,Medicaid,Overland Park,Neurological,7,7690.74,6507.55,0,72
+P001061,V0001061,2025-02-08,2025-02-11,Oncology,Medicaid,Wichita,Cardiac,3,8569.25,6470.59,0,78
+P001062,V0001062,2025-12-21,2025-12-27,Orthopedics,Medicare,Wichita,Injury,6,6663.41,4638.39,0,78
+P001063,V0001063,2025-09-26,2025-10-01,Orthopedics,Commercial,Kansas City,Cancer Care,5,11411.9,7806.25,0,78
+P001064,V0001064,2025-12-16,2025-12-17,Neurology,Medicare,Topeka,Respiratory,1,6317.23,5115.88,0,80
+P001065,V0001065,2025-08-16,2025-08-23,Neurology,Medicaid,Overland Park,Neurological,7,11219.23,6709.44,0,82
+P001066,V0001066,2025-06-16,2025-06-21,Cardiology,Self Pay,Kansas City,Cardiac,5,9751.79,8504.99,0,94
+P001067,V0001067,2025-10-05,2025-10-08,Neurology,Self Pay,Overland Park,General Illness,3,5250.82,4662.75,0,82
+P001068,V0001068,2025-04-30,2025-05-04,Orthopedics,Medicaid,Wichita,General Illness,4,12218.17,8282.15,0,89
+P001069,V0001069,2025-09-11,2025-09-16,Orthopedics,Medicare,Overland Park,General Illness,5,10591.65,9325.39,0,75
+P001070,V0001070,2025-04-21,2025-04-25,Orthopedics,Commercial,Kansas City,Cancer Care,4,10974.82,7384.13,1,85
+P001071,V0001071,2025-03-11,2025-03-12,Neurology,Self Pay,Kansas City,Neurological,1,10765.49,9023.72,0,92
+P001072,V0001072,2025-10-26,2025-10-27,Neurology,Medicaid,Topeka,Injury,1,10066.27,6766.62,0,77
+P001073,V0001073,2025-12-27,2025-12-28,Neurology,Medicaid,Overland Park,Neurological,1,10169.11,7306.0,0,92
+P001074,V0001074,2025-12-21,2025-12-24,Emergency,Medicare,Wichita,Injury,3,5131.68,3700.86,0,92
+P001075,V0001075,2025-03-01,2025-03-06,General Medicine,Medicaid,Overland Park,General Illness,5,9236.22,5115.17,0,80
+P001076,V0001076,2025-05-08,2025-05-18,General Medicine,Medicare,Topeka,Injury,10,2856.44,2313.12,0,77
+P001077,V0001077,2025-11-29,2025-12-03,Orthopedics,Medicare,Kansas City,Cancer Care,4,9001.62,6560.84,0,85
+P001078,V0001078,2025-08-21,2025-08-24,General Medicine,Commercial,Overland Park,Respiratory,3,4824.21,3652.87,0,76
+P001079,V0001079,2025-11-01,2025-11-02,Oncology,Self Pay,Topeka,Respiratory,1,3729.19,2670.22,0,89
+P001080,V0001080,2025-02-05,2025-02-09,Emergency,Medicare,Kansas City,General Illness,4,11640.89,9557.1,0,100
+P001081,V0001081,2025-05-08,2025-05-12,Emergency,Medicare,Overland Park,Cardiac,4,7898.39,6001.03,1,63
+P001082,V0001082,2025-05-16,2025-05-17,General Medicine,Medicare,Kansas City,Respiratory,1,3254.58,2460.19,0,85
+P001083,V0001083,2025-02-28,2025-03-04,Emergency,Commercial,Overland Park,Cardiac,4,10408.25,8741.7,0,76
+P001084,V0001084,2025-08-29,2025-08-30,Orthopedics,Commercial,Topeka,Injury,1,11616.11,8722.31,0,87
+P001085,V0001085,2025-05-30,2025-06-02,Neurology,Self Pay,Topeka,Injury,3,5995.79,4616.57,0,72
+P001086,V0001086,2025-01-29,2025-02-03,Emergency,Medicaid,Overland Park,Injury,5,10294.83,5723.55,0,72
+P001087,V0001087,2025-02-16,2025-02-20,Emergency,Commercial,Topeka,Cardiac,4,14116.47,9199.25,0,94
+P001088,V0001088,2025-06-18,2025-06-24,Orthopedics,Self Pay,Overland Park,Cardiac,6,10006.23,7844.31,0,86
+P001089,V0001089,2025-11-06,2025-11-15,Oncology,Commercial,Overland Park,General Illness,9,7178.76,6173.06,0,75
+P001090,V0001090,2025-08-05,2025-08-14,Neurology,Medicaid,Kansas City,Cardiac,9,900.0,732.66,1,91
+P001091,V0001091,2025-06-09,2025-06-11,Emergency,Self Pay,Kansas City,Respiratory,2,8005.34,4458.09,0,70
+P001092,V0001092,2025-10-28,2025-10-30,Cardiology,Medicare,Wichita,Neurological,2,10040.7,7484.94,0,85
+P001093,V0001093,2025-04-29,2025-05-08,Oncology,Commercial,Wichita,Cancer Care,9,12643.11,7946.1,0,75
+P001094,V0001094,2025-08-11,2025-08-14,Cardiology,Commercial,Overland Park,Cancer Care,3,8447.18,6121.88,0,73
+P001095,V0001095,2025-04-21,2025-05-05,Emergency,Self Pay,Overland Park,Injury,14,11233.4,9796.38,0,89
+P001096,V0001096,2025-09-14,2025-09-15,Neurology,Medicaid,Kansas City,Respiratory,1,5087.65,3048.56,0,80
+P001097,V0001097,2025-04-28,2025-04-30,General Medicine,Commercial,Overland Park,Cancer Care,2,9422.8,5676.76,0,84
+P001098,V0001098,2025-05-29,2025-06-02,Cardiology,Self Pay,Overland Park,Cardiac,4,3704.02,2246.39,0,93
+P001099,V0001099,2025-04-15,2025-04-16,Orthopedics,Medicaid,Overland Park,Cardiac,1,6975.74,5305.28,0,84
+P001100,V0001100,2025-02-01,2025-02-04,Cardiology,Self Pay,Topeka,General Illness,3,11293.12,9507.43,0,100
+P001101,V0001101,2025-12-15,2025-12-18,General Medicine,Medicaid,Wichita,Injury,3,9877.85,8062.62,0,100
+P001102,V0001102,2025-09-25,2025-09-27,General Medicine,Medicaid,Kansas City,Cancer Care,2,7970.58,6145.22,0,72
+P001103,V0001103,2025-06-11,2025-06-13,Emergency,Medicaid,Kansas City,Injury,2,9697.86,7602.5,0,98
+P001104,V0001104,2025-09-21,2025-09-26,Cardiology,Medicare,Overland Park,General Illness,5,8422.43,5826.21,0,79
+P001105,V0001105,2025-05-06,2025-05-09,Neurology,Commercial,Overland Park,Injury,3,9824.4,6908.93,0,78
+P001106,V0001106,2025-03-03,2025-03-04,Oncology,Medicaid,Wichita,Cancer Care,1,4344.46,2661.87,1,83
+P001107,V0001107,2025-06-09,2025-06-12,Emergency,Commercial,Kansas City,Cancer Care,3,7650.52,4704.96,0,89
+P001108,V0001108,2025-07-18,2025-07-22,Neurology,Self Pay,Kansas City,Injury,4,6435.28,5166.58,0,83
+P001109,V0001109,2025-12-09,2025-12-10,Oncology,Medicare,Wichita,Injury,1,6903.39,4489.52,0,83
+P001110,V0001110,2025-09-02,2025-09-04,General Medicine,Self Pay,Topeka,Cancer Care,2,3366.93,2862.24,1,71
+P001111,V0001111,2025-08-17,2025-08-18,General Medicine,Medicaid,Kansas City,Respiratory,1,11203.66,8863.65,0,74
+P001112,V0001112,2025-08-22,2025-08-26,Emergency,Medicaid,Overland Park,Respiratory,4,12503.43,7316.24,0,87
+P001113,V0001113,2025-10-13,2025-10-16,Cardiology,Commercial,Wichita,General Illness,3,7259.2,6195.89,0,85
+P001114,V0001114,2025-11-14,2025-11-16,Emergency,Medicaid,Kansas City,General Illness,2,7888.04,5495.17,0,61
+P001115,V0001115,2025-06-24,2025-06-27,Neurology,Commercial,Overland Park,Neurological,3,7096.35,6190.56,1,87
+P001116,V0001116,2025-12-24,2025-12-26,Emergency,Commercial,Kansas City,Injury,2,12921.09,9018.49,0,71
+P001117,V0001117,2025-12-10,2025-12-11,Cardiology,Commercial,Kansas City,Injury,1,7309.96,6214.58,0,77
+P001118,V0001118,2025-03-25,2025-03-26,Oncology,Self Pay,Overland Park,Cardiac,1,11617.27,10420.71,0,76
+P001119,V0001119,2025-03-30,2025-04-07,Neurology,Self Pay,Topeka,Injury,8,11557.69,7455.69,0,77
+P001120,V0001120,2025-03-05,2025-03-14,Cardiology,Self Pay,Kansas City,Respiratory,9,9229.3,7281.87,0,83
+P001121,V0001121,2025-05-13,2025-05-14,General Medicine,Self Pay,Wichita,Cardiac,1,4033.47,3391.98,0,97
+P001122,V0001122,2025-04-05,2025-04-06,Oncology,Medicaid,Wichita,Neurological,1,6161.18,3550.42,0,62
+P001123,V0001123,2025-04-14,2025-04-17,General Medicine,Medicare,Overland Park,Neurological,3,6984.51,4852.96,0,67
+P001124,V0001124,2025-02-24,2025-02-26,Oncology,Medicaid,Overland Park,Respiratory,2,2756.94,1894.29,0,83
+P001125,V0001125,2025-05-11,2025-05-14,Oncology,Self Pay,Overland Park,Cancer Care,3,7345.42,4462.76,1,79
+P001126,V0001126,2025-06-14,2025-06-18,Orthopedics,Medicare,Topeka,General Illness,4,7262.66,6478.1,0,72
+P001127,V0001127,2025-04-07,2025-04-09,General Medicine,Self Pay,Kansas City,Respiratory,2,9836.26,8251.17,1,73
+P001128,V0001128,2025-04-29,2025-04-30,Oncology,Medicaid,Kansas City,Injury,1,6596.51,4367.21,0,94
+P001129,V0001129,2025-11-07,2025-11-14,Emergency,Commercial,Topeka,Cardiac,7,6949.52,4711.59,0,83
+P001130,V0001130,2025-06-12,2025-06-13,Orthopedics,Medicaid,Topeka,Injury,1,10475.33,9002.41,0,80
+P001131,V0001131,2025-11-13,2025-11-15,Orthopedics,Self Pay,Wichita,Injury,2,10494.45,6947.36,1,72
+P001132,V0001132,2025-02-26,2025-03-01,Cardiology,Commercial,Wichita,General Illness,3,7449.48,6098.98,0,80
+P001133,V0001133,2025-10-18,2025-10-22,Cardiology,Commercial,Overland Park,Cardiac,4,8201.21,5503.07,0,91
+P001134,V0001134,2025-06-07,2025-06-09,Orthopedics,Medicaid,Wichita,Neurological,2,10089.5,6241.97,0,79
+P001135,V0001135,2025-06-07,2025-06-09,Cardiology,Medicare,Topeka,General Illness,2,8978.93,6596.53,0,79
+P001136,V0001136,2025-01-29,2025-02-06,Orthopedics,Medicare,Topeka,Cardiac,8,9520.7,7466.66,0,88
+P001137,V0001137,2025-12-13,2025-12-16,Oncology,Commercial,Wichita,Injury,3,10435.52,9008.5,0,89
+P001138,V0001138,2025-08-29,2025-08-31,Neurology,Medicare,Topeka,Injury,2,6883.49,5756.34,0,67
+P001139,V0001139,2025-05-08,2025-05-15,Emergency,Commercial,Kansas City,Injury,7,12618.21,11105.01,0,89
+P001140,V0001140,2025-01-14,2025-01-22,Emergency,Medicare,Topeka,Respiratory,8,12601.97,8969.01,0,77
+P001141,V0001141,2025-11-11,2025-11-15,Emergency,Self Pay,Kansas City,Cardiac,4,5884.88,3787.56,0,68
+P001142,V0001142,2025-08-25,2025-08-28,General Medicine,Self Pay,Topeka,Neurological,3,6060.69,3930.12,1,81
+P001143,V0001143,2025-07-13,2025-07-15,Orthopedics,Self Pay,Topeka,Injury,2,9884.25,7045.88,0,67
+P001144,V0001144,2025-06-09,2025-06-16,General Medicine,Medicaid,Kansas City,Cancer Care,7,7623.97,4360.82,1,79
+P001145,V0001145,2025-10-28,2025-10-29,Oncology,Commercial,Wichita,Neurological,1,9875.7,7331.25,1,88
+P001146,V0001146,2025-08-02,2025-08-06,Emergency,Medicare,Overland Park,Cardiac,4,3093.65,1904.36,0,83
+P001147,V0001147,2025-07-05,2025-07-12,Oncology,Medicaid,Kansas City,General Illness,7,8072.94,7215.19,0,71
+P001148,V0001148,2025-10-19,2025-10-24,Emergency,Self Pay,Wichita,Respiratory,5,7646.34,5842.08,0,93
+P001149,V0001149,2025-03-09,2025-03-17,Neurology,Commercial,Overland Park,Cancer Care,8,6937.2,5284.42,0,74
+P001150,V0001150,2025-05-29,2025-05-31,Oncology,Medicaid,Kansas City,Cardiac,2,7157.54,5908.68,0,90
+P001151,V0001151,2025-11-06,2025-11-10,Emergency,Medicare,Topeka,General Illness,4,7481.65,5337.55,0,77
+P001152,V0001152,2025-08-10,2025-08-16,Cardiology,Self Pay,Kansas City,Neurological,6,7374.25,5967.03,0,93
+P001153,V0001153,2025-04-14,2025-04-15,Orthopedics,Medicaid,Topeka,Cancer Care,1,7493.8,5458.77,0,73
+P001154,V0001154,2025-04-06,2025-04-08,Neurology,Commercial,Overland Park,Cancer Care,2,7587.6,5936.39,0,64
+P001155,V0001155,2025-07-13,2025-07-14,Oncology,Medicare,Overland Park,Respiratory,1,7490.76,4233.83,0,84
+P001156,V0001156,2025-11-29,2025-12-02,Oncology,Commercial,Topeka,Respiratory,3,9808.78,6186.71,0,87
+P001157,V0001157,2025-01-29,2025-01-31,Cardiology,Commercial,Overland Park,Cancer Care,2,7265.79,6249.34,0,79
+P001158,V0001158,2025-08-25,2025-09-02,Cardiology,Medicare,Overland Park,Cardiac,8,4380.72,3687.68,0,80
+P001159,V0001159,2025-11-20,2025-11-26,Neurology,Commercial,Wichita,Cardiac,6,10915.52,7353.47,0,60
+P001160,V0001160,2025-11-05,2025-11-06,General Medicine,Medicaid,Topeka,Cardiac,1,4976.55,3104.46,1,78
+P001161,V0001161,2025-08-04,2025-08-05,Cardiology,Self Pay,Kansas City,Respiratory,1,5865.12,3581.81,0,76
+P001162,V0001162,2025-01-03,2025-01-04,Orthopedics,Medicare,Overland Park,Cancer Care,1,3333.51,2909.31,0,77
+P001163,V0001163,2025-05-11,2025-05-13,Cardiology,Medicare,Overland Park,Cancer Care,2,11378.77,6265.38,0,86
+P001164,V0001164,2025-03-31,2025-04-13,Cardiology,Commercial,Wichita,General Illness,13,7044.58,5367.08,0,82
+P001165,V0001165,2025-11-01,2025-11-06,General Medicine,Medicare,Topeka,Neurological,5,5163.53,4223.01,0,100
+P001166,V0001166,2025-09-19,2025-09-22,Emergency,Self Pay,Kansas City,Neurological,3,9983.89,8044.69,0,68
+P001167,V0001167,2025-02-14,2025-02-19,Emergency,Self Pay,Overland Park,Injury,5,3529.23,2297.52,0,63
+P001168,V0001168,2025-08-24,2025-08-25,Cardiology,Medicare,Topeka,Neurological,1,8772.85,7685.39,0,81
+P001169,V0001169,2025-05-06,2025-05-08,Cardiology,Medicare,Overland Park,Neurological,2,3805.33,3351.47,0,81
+P001170,V0001170,2025-07-02,2025-07-05,Oncology,Self Pay,Topeka,Injury,3,9148.6,6654.27,0,78
+P001171,V0001171,2025-03-24,2025-03-25,General Medicine,Medicare,Wichita,Respiratory,1,5293.69,4214.02,0,89
+P001172,V0001172,2025-03-14,2025-03-15,Cardiology,Medicaid,Kansas City,Cancer Care,1,1885.5,1245.37,0,89
+P001173,V0001173,2025-06-01,2025-06-06,Cardiology,Self Pay,Wichita,Neurological,5,11769.45,7659.72,0,73
+P001174,V0001174,2025-10-31,2025-11-01,Neurology,Self Pay,Topeka,Neurological,1,12929.43,8415.16,0,78
+P001175,V0001175,2025-09-23,2025-09-30,Cardiology,Self Pay,Overland Park,Cancer Care,7,8261.27,5096.97,0,84
+P001176,V0001176,2025-03-28,2025-03-30,Cardiology,Commercial,Topeka,General Illness,2,5839.14,4746.31,0,78
+P001177,V0001177,2025-07-16,2025-07-18,Emergency,Self Pay,Kansas City,Injury,2,7559.23,5667.99,0,97
+P001178,V0001178,2025-08-06,2025-08-08,Orthopedics,Medicaid,Wichita,General Illness,2,6922.71,4513.24,0,84
+P001179,V0001179,2025-03-19,2025-03-23,Neurology,Commercial,Kansas City,General Illness,4,10321.74,7634.11,0,83
+P001180,V0001180,2025-09-02,2025-09-12,Orthopedics,Self Pay,Wichita,Cancer Care,10,7683.25,5871.92,0,86
+P001181,V0001181,2025-06-02,2025-06-03,Cardiology,Commercial,Overland Park,General Illness,1,6125.77,4280.02,0,100
+P001182,V0001182,2025-07-07,2025-07-13,General Medicine,Self Pay,Topeka,Cancer Care,6,9191.98,6514.64,0,91
+P001183,V0001183,2025-10-20,2025-10-22,General Medicine,Medicare,Topeka,Cardiac,2,10379.38,6124.62,1,84
+P001184,V0001184,2025-10-09,2025-10-13,Oncology,Self Pay,Overland Park,Injury,4,8620.57,5001.8,0,87
+P001185,V0001185,2025-03-01,2025-03-02,Cardiology,Commercial,Topeka,Neurological,1,8849.98,5808.96,0,75
+P001186,V0001186,2025-08-14,2025-08-15,Neurology,Medicaid,Topeka,Cancer Care,1,4392.16,3101.05,0,68
+P001187,V0001187,2025-01-11,2025-01-14,Orthopedics,Medicaid,Wichita,Respiratory,3,5982.18,3871.79,0,66
+P001188,V0001188,2025-06-20,2025-06-21,Orthopedics,Self Pay,Topeka,Respiratory,1,9975.55,7947.69,0,80
+P001189,V0001189,2025-07-09,2025-07-12,Neurology,Commercial,Topeka,General Illness,3,10734.52,9379.36,1,84
+P001190,V0001190,2025-10-03,2025-10-06,Emergency,Medicaid,Topeka,Injury,3,5884.58,4844.77,1,85
+P001191,V0001191,2025-09-11,2025-09-17,Cardiology,Self Pay,Kansas City,Respiratory,6,4954.71,4418.43,0,80
+P001192,V0001192,2025-04-09,2025-04-13,Cardiology,Commercial,Overland Park,Cardiac,4,5142.67,3406.18,0,81
+P001193,V0001193,2025-06-09,2025-06-14,Cardiology,Medicare,Kansas City,Neurological,5,9034.15,7459.34,1,77
+P001194,V0001194,2025-05-16,2025-05-18,Emergency,Commercial,Overland Park,Cancer Care,2,4238.62,2461.36,0,94
+P001195,V0001195,2025-10-10,2025-10-13,Emergency,Medicare,Wichita,Cardiac,3,8160.87,6143.12,0,78
+P001196,V0001196,2025-01-21,2025-01-28,General Medicine,Self Pay,Wichita,Neurological,7,11755.12,7802.81,0,85
+P001197,V0001197,2025-02-17,2025-02-20,General Medicine,Medicare,Overland Park,Injury,3,6706.08,5542.86,0,96
+P001198,V0001198,2025-01-20,2025-01-21,Emergency,Commercial,Overland Park,Respiratory,1,14800.18,9025.07,1,100
+P001199,V0001199,2025-01-20,2025-01-22,Emergency,Medicaid,Overland Park,Respiratory,2,10124.7,6889.48,1,77
+P001200,V0001200,2025-08-26,2025-08-30,Cardiology,Commercial,Overland Park,Cardiac,4,6800.68,4661.52,0,79
+P000081,V0000081,2025-04-11,2025-04-17,Orthopedics,Medicaid,Kansas City,General Illness,6,11874.33,6837.64,0,79
